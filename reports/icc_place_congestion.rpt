@@ -1,0 +1,352 @@
+[begin initializing data for legality checker]
+
+Initializing Data Structure ...
+INFO: legalizer_via_spacing_check_mode 0
+  Reading technology information ...
+    Technology table contains 9 routable metal layers
+    This is considered as a 9-metal-layer design
+    Reading library information from DB ...
+  Reading misc information ...
+    array <unit> has 0 vertical and 120 horizontal rows
+    36 pre-routes for placement blockage/checking
+    157 pre-routes for map congestion calculation
+  Checking information read in ...
+    design style = Horizontal masters, Horizontal rows
+
+  Preprocessing design ...
+    splitting rows by natural obstacles ...
+... design style 0
+... number of base array 1 0
+INFO:... use original rows...
+[end initializing data for legality checker]
+Running global router for congestion map ...
+Start Global Route ... 
+[Init] Elapsed real time: 0:00:00 
+[Init] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[Init] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[Init] Total (MB): Used    6  Alloctr    6  Proc 1505 
+Printing options for 'set_route_zrt_common_options'
+
+Printing options for 'set_route_zrt_global_options'
+
+Begin global routing.
+Turn off antenna since no rule is specified
+Cell Min-Routing-Layer = M1
+Cell Max-Routing-Layer = M9
+Warning: Ignore 2 top cell ports with no pins. (ZRT-027)
+Via on layer (VIA7) needs more than one tracks
+Warning: Layer M7 pitch 0.280 may be too small: wire/via-down 0.280, wire/via-up 0.420. (ZRT-026)
+Transition layer name: M7(6)
+Current Stage stats:
+[End of Read DB] Elapsed real time: 0:00:00 
+[End of Read DB] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Read DB] Stage (MB): Used   26  Alloctr   26  Proc   23 
+[End of Read DB] Total (MB): Used   32  Alloctr   33  Proc 1529 
+Constructing data structure ...
+Design statistics:
+Design Bounding Box (0.00,0.00,334.64,332.40)
+Number of routing layers = 9
+layer M1, dir Hor, min width = 0.12, min space = 0.12 pitch = 0.28
+layer M2, dir Ver, min width = 0.14, min space = 0.14 pitch = 0.28
+layer M3, dir Hor, min width = 0.14, min space = 0.14 pitch = 0.28
+layer M4, dir Ver, min width = 0.14, min space = 0.14 pitch = 0.28
+layer M5, dir Hor, min width = 0.14, min space = 0.14 pitch = 0.28
+layer M6, dir Ver, min width = 0.14, min space = 0.14 pitch = 0.28
+layer M7, dir Hor, min width = 0.14, min space = 0.14 pitch = 0.28
+layer M8, dir Ver, min width = 0.42, min space = 0.42 pitch = 0.84
+layer M9, dir Hor, min width = 0.42, min space = 0.42 pitch = 0.84
+Current Stage stats:
+[End of Build Tech Data] Elapsed real time: 0:00:00 
+[End of Build Tech Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Tech Data] Stage (MB): Used    1  Alloctr    1  Proc    0 
+[End of Build Tech Data] Total (MB): Used   34  Alloctr   34  Proc 1529 
+Net statistics:
+Total number of nets     = 12937
+Number of nets to route  = 12935
+Number of nets with min-layer-mode soft = 7
+Number of nets with min-layer-mode soft-cost-medium = 7
+2 nets are fully connected,
+ of which 2 are detail routed and 0 are global routed.
+Current Stage stats:
+[End of Build All Nets] Elapsed real time: 0:00:00 
+[End of Build All Nets] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build All Nets] Stage (MB): Used    4  Alloctr    4  Proc    2 
+[End of Build All Nets] Total (MB): Used   38  Alloctr   38  Proc 1531 
+Average gCell capacity  2.49	 on layer (1)	 M1
+Average gCell capacity  8.49	 on layer (2)	 M2
+Average gCell capacity  8.75	 on layer (3)	 M3
+Average gCell capacity  8.49	 on layer (4)	 M4
+Average gCell capacity  8.75	 on layer (5)	 M5
+Average gCell capacity  8.49	 on layer (6)	 M6
+Average gCell capacity  8.51	 on layer (7)	 M7
+Average gCell capacity  2.42	 on layer (8)	 M8
+Average gCell capacity  2.43	 on layer (9)	 M9
+Average number of tracks per gCell 9.00	 on layer (1)	 M1
+Average number of tracks per gCell 8.98	 on layer (2)	 M2
+Average number of tracks per gCell 8.99	 on layer (3)	 M3
+Average number of tracks per gCell 8.98	 on layer (4)	 M4
+Average number of tracks per gCell 8.99	 on layer (5)	 M5
+Average number of tracks per gCell 8.98	 on layer (6)	 M6
+Average number of tracks per gCell 8.99	 on layer (7)	 M7
+Average number of tracks per gCell 3.00	 on layer (8)	 M8
+Average number of tracks per gCell 3.00	 on layer (9)	 M9
+Number of gCells = 158004
+Current Stage stats:
+[End of Build Congestion map] Elapsed real time: 0:00:00 
+[End of Build Congestion map] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Congestion map] Stage (MB): Used    0  Alloctr    0  Proc    2 
+[End of Build Congestion map] Total (MB): Used   38  Alloctr   39  Proc 1534 
+Total stats:
+[End of Build Data] Elapsed real time: 0:00:00 
+[End of Build Data] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Build Data] Stage (MB): Used    6  Alloctr    6  Proc    4 
+[End of Build Data] Total (MB): Used   38  Alloctr   39  Proc 1534 
+Current Stage stats:
+[End of Blocked Pin Detection] Elapsed real time: 0:00:00 
+[End of Blocked Pin Detection] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Blocked Pin Detection] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Blocked Pin Detection] Total (MB): Used   38  Alloctr   39  Proc 1534 
+Information: Using 1 threads for routing. (ZRT-444)
+multi gcell levels ON
+
+Start GR phase 0
+10% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+20% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+30% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+40% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+50% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+60% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+70% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+80% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+90% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+Current Stage stats:
+[End of Initial Routing] Elapsed real time: 0:00:00 
+[End of Initial Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Initial Routing] Stage (MB): Used    8  Alloctr    8  Proc   12 
+[End of Initial Routing] Total (MB): Used   47  Alloctr   48  Proc 1547 
+Initial. Routing result:
+Initial. Both Dirs: Overflow =  1022 Max = 3 GRCs =  1211 (3.45%)
+Initial. H routing: Overflow =   546 Max = 3 (GRCs =  2) GRCs =   499 (2.84%)
+Initial. V routing: Overflow =   476 Max = 3 (GRCs =  6) GRCs =   712 (4.06%)
+Initial. M1         Overflow =    29 Max = 1 (GRCs = 24) GRCs =    33 (0.19%)
+Initial. M2         Overflow =   437 Max = 3 (GRCs =  6) GRCs =   674 (3.84%)
+Initial. M3         Overflow =   516 Max = 3 (GRCs =  2) GRCs =   465 (2.65%)
+Initial. M4         Overflow =    37 Max = 2 (GRCs =  1) GRCs =    36 (0.21%)
+Initial. M5         Overflow =     1 Max = 1 (GRCs =  1) GRCs =     1 (0.01%)
+Initial. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+Initial. M8         Overflow =     2 Max = 1 (GRCs =  2) GRCs =     2 (0.01%)
+Initial. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+Initial. Total Wire Length = 363170.87
+Initial. Layer M1 wire length = 2777.57
+Initial. Layer M2 wire length = 92886.37
+Initial. Layer M3 wire length = 139062.95
+Initial. Layer M4 wire length = 87491.70
+Initial. Layer M5 wire length = 35017.29
+Initial. Layer M6 wire length = 4376.38
+Initial. Layer M7 wire length = 3.40
+Initial. Layer M8 wire length = 842.68
+Initial. Layer M9 wire length = 712.54
+Initial. Total Number of Contacts = 102640
+Initial. Via via1 count = 47467
+Initial. Via via2 count = 40480
+Initial. Via via3 count = 10880
+Initial. Via via4 count = 3266
+Initial. Via via5 count = 396
+Initial. Via via6 count = 53
+Initial. Via via7 count = 53
+Initial. Via via8 count = 45
+Initial. completed.
+
+Start GR phase 1
+10% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+20% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+30% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+40% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+50% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+60% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+70% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+80% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+90% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+Current Stage stats:
+[End of Phase1 Routing] Elapsed real time: 0:00:00 
+[End of Phase1 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase1 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase1 Routing] Total (MB): Used   47  Alloctr   48  Proc 1547 
+phase1. Routing result:
+phase1. Both Dirs: Overflow =   262 Max = 3 GRCs =   315 (0.90%)
+phase1. H routing: Overflow =    14 Max = 1 (GRCs =  9) GRCs =    20 (0.11%)
+phase1. V routing: Overflow =   247 Max = 3 (GRCs =  6) GRCs =   295 (1.68%)
+phase1. M1         Overflow =    12 Max = 1 (GRCs =  7) GRCs =    17 (0.10%)
+phase1. M2         Overflow =   247 Max = 3 (GRCs =  6) GRCs =   295 (1.68%)
+phase1. M3         Overflow =     2 Max = 1 (GRCs =  2) GRCs =     3 (0.02%)
+phase1. M4         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase1. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+phase1. Total Wire Length = 364097.88
+phase1. Layer M1 wire length = 2780.74
+phase1. Layer M2 wire length = 89286.15
+phase1. Layer M3 wire length = 134640.36
+phase1. Layer M4 wire length = 90727.26
+phase1. Layer M5 wire length = 39589.39
+phase1. Layer M6 wire length = 5416.82
+phase1. Layer M7 wire length = 98.78
+phase1. Layer M8 wire length = 845.09
+phase1. Layer M9 wire length = 713.29
+phase1. Total Number of Contacts = 104275
+phase1. Via via1 count = 47465
+phase1. Via via2 count = 40467
+phase1. Via via3 count = 11757
+phase1. Via via4 count = 3888
+phase1. Via via5 count = 542
+phase1. Via via6 count = 59
+phase1. Via via7 count = 51
+phase1. Via via8 count = 46
+phase1. completed.
+
+Start GR phase 2
+10% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+20% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+30% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+40% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+50% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+60% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+70% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+80% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+90% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+Current Stage stats:
+[End of Phase2 Routing] Elapsed real time: 0:00:00 
+[End of Phase2 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase2 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase2 Routing] Total (MB): Used   47  Alloctr   48  Proc 1547 
+phase2. Routing result:
+phase2. Both Dirs: Overflow =   248 Max = 3 GRCs =   242 (0.69%)
+phase2. H routing: Overflow =    10 Max = 1 (GRCs =  5) GRCs =    15 (0.09%)
+phase2. V routing: Overflow =   238 Max = 3 (GRCs =  6) GRCs =   227 (1.29%)
+phase2. M1         Overflow =    10 Max = 1 (GRCs =  5) GRCs =    15 (0.09%)
+phase2. M2         Overflow =   238 Max = 3 (GRCs =  6) GRCs =   227 (1.29%)
+phase2. M3         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M4         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase2. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+phase2. Total Wire Length = 364170.49
+phase2. Layer M1 wire length = 2780.11
+phase2. Layer M2 wire length = 89238.55
+phase2. Layer M3 wire length = 134517.30
+phase2. Layer M4 wire length = 90760.37
+phase2. Layer M5 wire length = 39753.04
+phase2. Layer M6 wire length = 5463.97
+phase2. Layer M7 wire length = 98.78
+phase2. Layer M8 wire length = 845.09
+phase2. Layer M9 wire length = 713.29
+phase2. Total Number of Contacts = 104350
+phase2. Via via1 count = 47465
+phase2. Via via2 count = 40475
+phase2. Via via3 count = 11779
+phase2. Via via4 count = 3919
+phase2. Via via5 count = 556
+phase2. Via via6 count = 59
+phase2. Via via7 count = 51
+phase2. Via via8 count = 46
+phase2. completed.
+
+Start GR phase 3
+10% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+20% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+30% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+40% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+50% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+60% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+70% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+80% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+90% of nets complete Elapsed cpu time: 0:00:00 Elapsed real time: 0:00:00
+Current Stage stats:
+[End of Phase3 Routing] Elapsed real time: 0:00:00 
+[End of Phase3 Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Phase3 Routing] Stage (MB): Used    0  Alloctr    0  Proc    0 
+[End of Phase3 Routing] Total (MB): Used   47  Alloctr   48  Proc 1547 
+phase3. Routing result:
+phase3. Both Dirs: Overflow =   249 Max = 3 GRCs =   243 (0.69%)
+phase3. H routing: Overflow =    10 Max = 1 (GRCs =  5) GRCs =    15 (0.09%)
+phase3. V routing: Overflow =   239 Max = 3 (GRCs =  6) GRCs =   228 (1.30%)
+phase3. M1         Overflow =    10 Max = 1 (GRCs =  5) GRCs =    15 (0.09%)
+phase3. M2         Overflow =   239 Max = 3 (GRCs =  6) GRCs =   228 (1.30%)
+phase3. M3         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase3. M4         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase3. M5         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase3. M6         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase3. M7         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase3. M8         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+phase3. M9         Overflow =     0 Max = 0 (GRCs =  0) GRCs =     0 (0.00%)
+
+phase3. Total Wire Length = 364165.34
+phase3. Layer M1 wire length = 2780.11
+phase3. Layer M2 wire length = 89233.40
+phase3. Layer M3 wire length = 134517.30
+phase3. Layer M4 wire length = 90762.88
+phase3. Layer M5 wire length = 39753.04
+phase3. Layer M6 wire length = 5461.45
+phase3. Layer M7 wire length = 98.78
+phase3. Layer M8 wire length = 845.09
+phase3. Layer M9 wire length = 713.29
+phase3. Total Number of Contacts = 104352
+phase3. Via via1 count = 47465
+phase3. Via via2 count = 40476
+phase3. Via via3 count = 11780
+phase3. Via via4 count = 3919
+phase3. Via via5 count = 556
+phase3. Via via6 count = 59
+phase3. Via via7 count = 51
+phase3. Via via8 count = 46
+phase3. completed.
+[End of Whole Chip Routing] Elapsed real time: 0:00:00 
+[End of Whole Chip Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[End of Whole Chip Routing] Stage (MB): Used   15  Alloctr   15  Proc   18 
+[End of Whole Chip Routing] Total (MB): Used   47  Alloctr   48  Proc 1547 
+
+Information: Global Routing terminated early: false (ZRT-103)
+
+Congestion utilization per direction:
+Average vertical track utilization   = 22.17 %
+Peak    vertical track utilization   = 166.67 %
+Average horizontal track utilization = 17.66 %
+Peak    horizontal track utilization = 73.68 %
+
+Current Stage stats:
+[GR: Done] Elapsed real time: 0:00:00 
+[GR: Done] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[GR: Done] Stage (MB): Used   -1  Alloctr   -1  Proc    0 
+[GR: Done] Total (MB): Used   46  Alloctr   47  Proc 1547 
+GR Total stats:
+[GR: Done] Elapsed real time: 0:00:01 
+[GR: Done] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[GR: Done] Stage (MB): Used   40  Alloctr   40  Proc   41 
+[GR: Done] Total (MB): Used   46  Alloctr   47  Proc 1547 
+Writing out congestion map...
+Updating congestion ...
+[DBOUT] Elapsed real time: 0:00:00 
+[DBOUT] Elapsed cpu  time: sys=0:00:00 usr=0:00:00 total=0:00:00
+[DBOUT] Stage (MB): Used  -35  Alloctr  -35  Proc    0 
+[DBOUT] Total (MB): Used    6  Alloctr    7  Proc 1547 
+Final total stats:
+[End of Global Routing] Elapsed real time: 0:00:01 
+[End of Global Routing] Elapsed cpu  time: sys=0:00:00 usr=0:00:01 total=0:00:01
+[End of Global Routing] Stage (MB): Used    0  Alloctr    0  Proc   41 
+[End of Global Routing] Total (MB): Used    6  Alloctr    7  Proc 1547 
+
+Information: Reporting global route congestion data from Milkyway...
+
+Both Dirs: Overflow = 14 Max = 2 (2 GRCs) GRCs = 12 (0.03%)
+H routing: Overflow = 0 Max = 0 (0 GRCs) GRCs = 0  (0.00%)
+V routing: Overflow = 14 Max = 2 (2 GRCs) GRCs = 12  (0.03%)
+
+1

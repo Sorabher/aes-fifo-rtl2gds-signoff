@@ -1,0 +1,150 @@
+
+                                 Formality (R)
+
+               Version L-2016.03-SP1 for linux64 - Apr 13, 2016 
+
+                    Copyright (c) 1988 - 2016 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+
+  ** Highlights of Formality (R) Version L-2016.03 **
+   - New alternate verification strategies for resolving inconclusive verifications
+   - Automation for deploying alternate strategies
+   - New command to export the mapping of reference to implementation registers
+   - New capability to combine PG and low power information from db libraries with Verilog functional models
+
+   * Please refer to the Formality Release Notes for details and additional enhancements
+
+Build: 4031317
+Hostname: IC (RHEL64)
+Current time: Tue Dec 15 12:40:00 2026
+
+Loading db file '/opt/Synopsys/Formality2016/libraries/syn/gtech.db'
+set_app_var hdlin_dwroot /opt/Synopsys/Synplify2015
+/opt/Synopsys/Synplify2015
+set_svf ../../output/aes_fifo_top.svf
+SVF set to '../../output/aes_fifo_top.svf'.
+1
+read_db /opt/Foundary_Library/TSMC90/aci/sc-x/synopsys/slow.db
+Loading db file '/opt/Foundary_Library/TSMC90/aci/sc-x/synopsys/slow.db'
+1
+read_verilog -r [glob ../../rtl/*.v]
+No target library specified, default is WORK
+Initializing DesignWare ...
+Initialization Complete
+Loading verilog file '/home/IC/projects/aes_sram_subsys/rtl/aes_core.v'
+Loading verilog file '/home/IC/projects/aes_sram_subsys/rtl/async_fifo.v'
+Loading verilog file '/home/IC/projects/aes_sram_subsys/rtl/aes_fifo_top.v'
+Loading verilog file '/home/IC/projects/aes_sram_subsys/rtl/aes_key_expand.v'
+Loading verilog file '/home/IC/projects/aes_sram_subsys/rtl/aes_sbox.v'
+Loading verilog file '/home/IC/projects/aes_sram_subsys/rtl/clk_div2.v'
+Current container set to 'r'
+1
+set_top r:/WORK/aes_fifo_top
+Setting top design to 'r:/WORK/aes_fifo_top'
+Status:   Elaborating design aes_fifo_top   ...  
+Status:   Elaborating design clk_div2   ...  
+Status:   Elaborating design async_fifo  DATA_WIDTH=32, ADDR_WIDTH=4 ...  
+Information: Created design named 'async_fifo_DATA_WIDTH32_ADDR_WIDTH4'. (FE-LINK-13)
+Status:   Elaborating design aes_core   ...  
+Status:   Elaborating design aes_sbox   ...  
+Status:   Elaborating design aes_key_expand   ...  
+Status:  Implementing inferred operators...
+Top design successfully set to 'r:/WORK/aes_fifo_top'
+Reference design set to 'r:/WORK/aes_fifo_top'
+1
+read_verilog -i ../../output/aes_fifo_top_syn.v
+No target library specified, default is WORK
+Loading verilog file '/home/IC/projects/aes_sram_subsys/output/aes_fifo_top_syn.v'
+Current container set to 'i'
+1
+set_top i:/WORK/aes_fifo_top
+Setting top design to 'i:/WORK/aes_fifo_top'
+Status:  Implementing inferred operators...
+Top design successfully set to 'i:/WORK/aes_fifo_top'
+Implementation design set to 'i:/WORK/aes_fifo_top'
+1
+match
+Reference design is 'r:/WORK/aes_fifo_top'
+Implementation design is 'i:/WORK/aes_fifo_top'
+Status:  Checking designs...
+Status:  Building verification models...
+Status:  Processing Guide Commands...
+
+***************************** Guidance Summary *****************************
+                                         Status
+Command                 Accepted   Rejected  Unsupported  Unprocessed  Total
+----------------------------------------------------------------------------
+change_names        :          9          1          0          0         10
+environment         :          4          0          0          0          4
+instance_map        :          5          0          0          0          5
+inv_push            :          1          0          0          0          1
+mark                :          6          0          0          0          6
+reg_constant        :         34          0          0          0         34
+reg_merging         :          2          0          0          0          2
+uniquify            :          2          0          0          0          2
+
+Note: If verification succeeds you can safely ignore unaccepted guidance commands.
+
+SVF files read:
+      ../../output/aes_fifo_top.svf
+
+SVF files produced:
+  /home/IC/projects/aes_sram_subsys/work/fm/formality_svf/
+    svf.txt
+****************************************************************************
+
+Status:  Matching...
+    
+*********************************** Matching Results ***********************************    
+ 1531 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 71 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 36(0) Unmatched reference(implementation) unread points    
+****************************************************************************************
+
+1
+verify
+Reference design is 'r:/WORK/aes_fifo_top'
+Implementation design is 'i:/WORK/aes_fifo_top'
+    
+*********************************** Matching Results ***********************************    
+ 1531 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 71 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+ 36(0) Unmatched reference(implementation) unread points    
+****************************************************************************************
+
+Status:  Verifying...
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/aes_fifo_top
+ Implementation design: i:/WORK/aes_fifo_top
+ 1531 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0      35    1496       0    1531
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+redirect ../../reports/fm_syn_failing_points.rpt {report_failing_points}
+redirect ../../reports/fm_syn_matched_points.rpt {report_matched_points}
+exit
+
+Maximum memory usage for this session: 519576 KB
+CPU usage for this session: 8.72 seconds
+Current time: Tue Dec 15 12:40:08 2026
+Elapsed time: 18 seconds
+
+Thank you for using Formality (R)!

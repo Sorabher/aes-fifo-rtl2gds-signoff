@@ -1,0 +1,67 @@
+ 
+****************************************
+Report : area
+Design : aes_fifo_top
+Version: K-2015.06
+Date   : Tue Dec 15 12:18:29 2026
+****************************************
+
+Library(s) Used:
+
+    slow (File: /opt/Foundary_Library/TSMC90/aci/sc-x/synopsys/slow.db)
+
+Number of ports:                         1150
+Number of nets:                         17509
+Number of cells:                        16418
+Number of combinational cells:          14896
+Number of sequential cells:              1498
+Number of macros/black boxes:               0
+Number of buf/inv:                       3443
+Number of references:                      44
+
+Combinational area:              70797.082902
+Buf/Inv area:                    10001.174670
+Noncombinational area:           27322.949488
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 98120.032390
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  -----------------------------------
+aes_fifo_top                      98120.0324    100.0   3706.5169   8355.0096  0.0000  aes_fifo_top
+u_aes_core                        72708.5533     74.1  13200.3651   7959.8738  0.0000  aes_core
+u_aes_core/gen_sbox[0].u_sb        2475.9504      2.5   2475.9504      0.0000  0.0000  aes_sbox_0
+u_aes_core/gen_sbox[10].u_sb       2455.4880      2.5   2455.4880      0.0000  0.0000  aes_sbox_10
+u_aes_core/gen_sbox[11].u_sb       2455.4880      2.5   2455.4880      0.0000  0.0000  aes_sbox_9
+u_aes_core/gen_sbox[12].u_sb       2632.5936      2.7   2632.5936      0.0000  0.0000  aes_sbox_8
+u_aes_core/gen_sbox[13].u_sb       2423.0304      2.5   2423.0304      0.0000  0.0000  aes_sbox_7
+u_aes_core/gen_sbox[14].u_sb       2366.5824      2.4   2366.5824      0.0000  0.0000  aes_sbox_6
+u_aes_core/gen_sbox[15].u_sb       2509.1136      2.6   2509.1136      0.0000  0.0000  aes_sbox_5
+u_aes_core/gen_sbox[1].u_sb        2487.9456      2.5   2487.9456      0.0000  0.0000  aes_sbox_19
+u_aes_core/gen_sbox[2].u_sb        2601.5472      2.7   2601.5472      0.0000  0.0000  aes_sbox_18
+u_aes_core/gen_sbox[3].u_sb        2744.7840      2.8   2744.7840      0.0000  0.0000  aes_sbox_17
+u_aes_core/gen_sbox[4].u_sb        2619.8928      2.7   2619.8928      0.0000  0.0000  aes_sbox_16
+u_aes_core/gen_sbox[5].u_sb        2439.9648      2.5   2439.9648      0.0000  0.0000  aes_sbox_15
+u_aes_core/gen_sbox[6].u_sb        2647.4112      2.7   2647.4112      0.0000  0.0000  aes_sbox_14
+u_aes_core/gen_sbox[7].u_sb        2815.3440      2.9   2815.3440      0.0000  0.0000  aes_sbox_13
+u_aes_core/gen_sbox[8].u_sb        2590.2576      2.6   2590.2576      0.0000  0.0000  aes_sbox_12
+u_aes_core/gen_sbox[9].u_sb        2525.3424      2.6   2525.3424      0.0000  0.0000  aes_sbox_11
+u_aes_core/u_key_exp              10757.5778     11.0   2110.4497      0.0000  0.0000  aes_key_expand
+u_aes_core/u_key_exp/u_ksb0        2135.1456      2.2   2135.1456      0.0000  0.0000  aes_sbox_4
+u_aes_core/u_key_exp/u_ksb1        2279.0880      2.3   2279.0880      0.0000  0.0000  aes_sbox_3
+u_aes_core/u_key_exp/u_ksb2        2028.6000      2.1   2028.6000      0.0000  0.0000  aes_sbox_2
+u_aes_core/u_key_exp/u_ksb3        2204.2944      2.2   2204.2944      0.0000  0.0000  aes_sbox_1
+u_clk_div                            18.3456      0.0      2.1168     16.2288  0.0000  clk_div2
+u_in_fifo                         13331.6070     13.6   2339.7697  10991.8373  0.0000  async_fifo_DATA_WIDTH32_ADDR_WIDTH4
+--------------------------------  ----------  -------  ----------  ----------  ------  -----------------------------------
+Total                                                  70797.0829  27322.9495  0.0000
+
+1

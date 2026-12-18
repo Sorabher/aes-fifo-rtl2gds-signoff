@@ -1,0 +1,22 @@
+ 
+****************************************
+check_design summary:
+Version:     K-2015.06
+Date:        Mon Dec 14 23:15:28 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                               1
+    Nets connected to multiple pins on same cell (LINT-33)          1
+
+Nets                                                                3
+    Unloaded nets (LINT-2)                                          3
+--------------------------------------------------------------------------------
+
+Warning: In design 'aes_fifo_top', net 'net10525' driven by pin 'C2944/Z' has no loads. (LINT-2)
+Warning: In design 'aes_fifo_top', net 'net10524' driven by pin 'C2927/Z' has no loads. (LINT-2)
+Warning: In design 'aes_fifo_top', net 'u_aes_core/net10608' driven by pin 'u_aes_core/C4455/Z' has no loads. (LINT-2)
+Warning: In design 'aes_fifo_top', the same net is connected to more than one pin on submodule 'u_in_fifo'. (LINT-33)
+   Net 'rst_n' is connected to pins 'wr_rst_n', 'rd_rst_n''.
+1

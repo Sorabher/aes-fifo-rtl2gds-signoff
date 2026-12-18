@@ -1,0 +1,33 @@
+Information: linking reference library : /opt/Foundary_Library/TSMC90/aci/sc-x/astro/tsmc090g_fram. (PSYN-878)
+
+  Linking design 'aes_fifo_top'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (25 designs)              aes_fifo_top.CEL, etc
+  slow (library)              /opt/Foundary_Library/TSMC90/aci/sc-x/synopsys/slow.db
+
+Floorplan loading succeeded.
+# GUI Debug: Building dc for netlist invalid. -- Time: 273ms
+Information: Updating graph... (UID-83)
+Information: Updating design information... (UID-85)
+
+Information: Checking generated_clocks...
+
+Information: Checking loops...
+
+Information: Checking no_input_delay...
+
+Information: Checking unconstrained_endpoints...
+
+Warning: The following end-points are not constrained for maximum delay.
+
+End point
+---------------
+clk_out
+
+Information: Checking pulse_clock_cell_type...
+
+Information: Checking no_driving_cell...
+
+Information: Checking partial_input_delay...
+1

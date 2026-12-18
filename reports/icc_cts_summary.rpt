@@ -1,0 +1,88 @@
+
+  Loading design 'aes_fifo_top'
+
+
+
+
+Information: Library Manufacturing Grid(GridResolution) : 5
+Information: Time Unit from Milkyway design library: 'ns' 
+Information: Design Library and main library timing units are matched - 1.000 ns. 
+Information: Resistance Unit from Milkyway design library: 'kohm' 
+Information: Design Library and main library resistance units are matched - 1.000 kohm. 
+Information: Capacitance Unit from Milkyway design library: 'pf' 
+Information: Design Library and main library capacitance units are matched - 1.000 pf. 
+60/12994 nets are routed
+Warning: Inconsistent library data found for layer POLY1. (RCEX-018)
+Information: The distance unit in Capacitance and Resistance is 1 micron. (RCEX-007)
+Information: The RC model used is global route TLU+. (RCEX-015)
+Information: Start mixed mode parasitic extraction. (RCEX-023)
+Information: Start rc extraction...
+Warning: Not enough nets are routed (60/12994 < 0.66667); will do extraction by using placement congestion map as background. (RCEX-047)
+Memory usage for extraction task 144 Mbytes -- main task 467 Mbytes.
+Information: Parasitic source is LPE. (RCEX-040)
+Information: Parasitic mode is RealRVirtualC. (RCEX-041)
+Information: Using virtual shield extraction. (RCEX-081)
+Information: Extraction mode is MIN_MAX. (RCEX-042)
+Information: Extraction derate is -40/25/125. (RCEX-043)
+Information: Start back annotation for parasitic extraction. (RCEX-023)
+Information: End back annotation for parasitic extraction. (RCEX-023)
+Information: Start timing update for parasitic extraction. (RCEX-023)
+Information: End timing update for parasitic extraction. (RCEX-023)
+Information: End parasitic extraction. (RCEX-023)
+Information: Start rc update...
+****************************************************************
+Information: TLUPlus based RC computation is enabled. (RCEX-141)
+****************************************************************
+Information: The distance unit in Capacitance and Resistance is 1 micron. (RCEX-007)
+Information: The RC model used is TLU+. (RCEX-015)
+Information: Library Derived Cap for layer M1 : 0.00016 0.00016 (RCEX-011)
+Information: Library Derived Res for layer M1 : 0.0011 0.0011 (RCEX-011)
+Information: Library Derived Cap for layer M2 : 0.0002 0.0002 (RCEX-011)
+Information: Library Derived Res for layer M2 : 0.00058 0.00058 (RCEX-011)
+Information: Library Derived Cap for layer M3 : 0.0002 0.0002 (RCEX-011)
+Information: Library Derived Res for layer M3 : 0.00058 0.00058 (RCEX-011)
+Information: Library Derived Cap for layer M4 : 0.0002 0.0002 (RCEX-011)
+Information: Library Derived Res for layer M4 : 0.00058 0.00058 (RCEX-011)
+Information: Library Derived Cap for layer M5 : 0.0002 0.0002 (RCEX-011)
+Information: Library Derived Res for layer M5 : 0.00058 0.00058 (RCEX-011)
+Information: Library Derived Cap for layer M6 : 0.0002 0.0002 (RCEX-011)
+Information: Library Derived Res for layer M6 : 0.00058 0.00058 (RCEX-011)
+Information: Library Derived Cap for layer M7 : 0.00019 0.00019 (RCEX-011)
+Information: Library Derived Res for layer M7 : 0.00058 0.00058 (RCEX-011)
+Information: Library Derived Cap for layer M8 : 0.00027 0.00027 (RCEX-011)
+Information: Library Derived Res for layer M8 : 6.5e-05 6.5e-05 (RCEX-011)
+Information: Library Derived Cap for layer M9 : 0.00025 0.00025 (RCEX-011)
+Information: Library Derived Res for layer M9 : 6.5e-05 6.5e-05 (RCEX-011)
+Information: Library Derived Horizontal Cap : 0.0002 0.0002 (RCEX-011)
+Information: Library Derived Horizontal Res : 0.00058 0.00058 (RCEX-011)
+Information: Library Derived Vertical Cap : 0.00022 0.00022 (RCEX-011)
+Information: Library Derived Vertical Res : 0.00045 0.00045 (RCEX-011)
+Information: Using derived R and C coefficients. (RCEX-008)
+Information: Using region-based R and C coefficients. (RCEX-013)
+Information: Library Derived Via Res : 0.002 0.002 (RCEX-011)
+Information: End rc update.
+Information: The mixed mode parasitic extraction has been performed. (RCEX-202)
+Information: Updating graph... (UID-83)
+Information: Input delay ('rise') on clock port 'clk_in' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('fall') on clock port 'clk_in' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('rise') on clock port 'clk_core' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('fall') on clock port 'clk_core' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('rise') on clock port 'clk_div2' will be added to the clock's propagated skew. (TIM-112)
+Information: Input delay ('fall') on clock port 'clk_div2' will be added to the clock's propagated skew. (TIM-112)
+ 
+****************************************
+Report : clock tree
+Design : aes_fifo_top
+Version: L-2016.03-SP1
+Date   : Thu Dec 17 10:50:52 2026
+****************************************
+
+Information: Float pin scale factor for the 'max' operating condition of scenario 'default' is set to 1.000 (CTS-375)
+
+======================= Clock Tree Summary ========================
+Clock                Sinks     CTBuffers ClkCells  Skew      LongestPath TotalDRC   BufferArea
+-----------------------------------------------------------------------------------------------
+clk_in               531       20        20        0.0302    0.1465      0            128.4192
+clk_core             964       37        38        0.0297    0.3448      0            237.0816
+clk_div2             132       4         4         0.0124    0.1653      0             25.4016
+1

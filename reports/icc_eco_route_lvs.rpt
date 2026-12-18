@@ -1,0 +1,67 @@
+
+-- LVS START : --
+Total area error in layer 0 is 0.  Elapsed =    0:00:00, CPU =    0:00:00
+Total area error in layer 1 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 2 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 3 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 4 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 5 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 6 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 7 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 8 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 9 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 10 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 11 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 12 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 13 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 14 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+Total area error in layer 15 is 0.  Elapsed =    0:00:01, CPU =    0:00:00
+ERROR : OUTPUT PortInst u_aes_core/gen_sbox_13__u_sb/U81 Y(109380) in net u_aes_core/gen_sbox_13__u_sb/n143(101151) is floating.
+
+ERROR : INPUT PortInst u_aes_core/gen_sbox_13__u_sb/U304 B(102551) in net u_aes_core/gen_sbox_13__u_sb/n294(98081) is floating.
+
+ERROR : INPUT PortInst u_aes_core/gen_sbox_13__u_sb/U304 A(102552) in net u_aes_core/gen_sbox_13__u_sb/n52(102687) is floating.
+
+ERROR : INPUT PortInst u_aes_core/gen_sbox_13__u_sb/U347 A0(100943) in net u_aes_core/gen_sbox_13__u_sb/n143(101151) is floating.
+
+ERROR : INPUT PortInst u_aes_core/gen_sbox_5__u_sb/U199 A(199706) in net u_aes_core/state_reg[40](197134) is floating.
+
+** Total Floating ports are 5.
+** Total Floating Nets are 0.
+ERROR : There are 2 nets short together.
+	u_aes_core/gen_sbox_5__u_sb/n6 (200729).
+	VSS (407321).
+
+** Total SHORT Nets are 1.
+ERROR : Logical Net u_aes_core/gen_sbox_13__u_sb/n294 is open.
+	Node 899 is in the region ((221,79),(227,87)).
+	Node 10092 is in the region ((220,76),(220,76)).
+	Total seperated nodes are 2.
+	Potential connection region ((219, 75), (222, 80)).
+** This OPEN is caused by PIN. Please check with FLOATING PIN option.
+ERROR : Logical Net u_aes_core/gen_sbox_13__u_sb/n143 is open.
+	Node 10174 is in the region ((218,76),(219,77)).
+	Node 9424 is in the region ((229,91),(231,91)).
+	Total seperated nodes are 2.
+	Potential connection region ((218, 76), (230, 92)).
+** This OPEN is caused by PIN. Please check with FLOATING PIN option.
+ERROR : Logical Net u_aes_core/gen_sbox_13__u_sb/n52 is open.
+	Node 10580 is in the region ((220,68),(222,94)).
+	Node 10091 is in the region ((221,76),(221,76)).
+	Total seperated nodes are 2.
+	Potential connection region ((220, 75), (222, 77)).
+** This OPEN is caused by PIN. Please check with FLOATING PIN option.
+ERROR : Logical Net u_aes_core/state_reg[40] is open.
+	Node 2914 is in the region ((23,267),(127,276)).
+	Node 2859 is in the region ((21,270),(21,271)).
+	Total seperated nodes are 2.
+	Potential connection region ((20, 269), (24, 272)).
+** This OPEN is caused by PIN. Please check with FLOATING PIN option.
+** Total OPEN Nets are 4.
+** Total Electrical Equivalent Error are 0.
+** Total Must Joint Error are 0.
+
+-- LVS END : --
+Elapsed =    0:00:01, CPU =    0:00:00
+Update error cell ...
+1

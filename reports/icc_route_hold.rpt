@@ -1,0 +1,329 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -input_pins
+        -nets
+        -max_paths 3
+        -transition_time
+        -capacitance
+Design : aes_fifo_top
+Version: L-2016.03-SP1
+Date   : Thu Dec 17 12:57:33 2026
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: fast   Library: fast
+	Parasitic source    : LPE
+	Parasitic mode      : RealRC
+	Extraction mode     : MIN_MAX
+	Extraction derating : -40/25/125
+
+Information: Percent of Arnoldi-based delays = 10.36%
+
+  Startpoint: u_clk_div/clk_div2_reg
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: u_clk_div/clk_div2_reg
+            (rising edge-triggered flip-flop clocked by clk_core)
+  Path Group: clk_core
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.00       0.00
+  u_clk_div/clk_div2_reg/CK (DFFRHQX8)                              0.00      0.00       0.00 r
+  u_clk_div/clk_div2_reg/Q (DFFRHQX8)                               0.03      0.06 @     0.06 f
+  u_clk_div/clk_div2 (net)                      3         0.02                0.00       0.06 f
+  u_clk_div/CLKBUFX4_G2IP/A (BUFX2)                                 0.03      0.00 @     0.06 f
+  u_clk_div/CLKBUFX4_G2IP/Y (BUFX2)                                 0.01      0.03       0.09 f
+  u_clk_div/clk_div2_G2IP (net)                 1         0.00                0.00       0.09 f
+  u_clk_div/U3/A (INVXL)                                            0.01      0.00 &     0.09 f
+  u_clk_div/U3/Y (INVXL)                                            0.02      0.02       0.11 r
+  u_clk_div/n1 (net)                            1         0.00                0.00       0.11 r
+  u_clk_div/clk_div2_reg/D (DFFRHQX8)                               0.02      0.00 &     0.11 r
+  data arrival time                                                                      0.11
+
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.00       0.00
+  clock uncertainty                                                           0.10       0.10
+  u_clk_div/clk_div2_reg/CK (DFFRHQX8)                                        0.00       0.10 r
+  library hold time                                                          -0.01       0.10
+  data required time                                                                     0.10
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     0.10
+  data arrival time                                                                     -0.11
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.01
+
+
+  Startpoint: u_in_fifo/wr_gray_sync1_reg_2_
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: u_in_fifo/wr_gray_sync2_reg_2_
+            (rising edge-triggered flip-flop clocked by clk_core)
+  Path Group: clk_core
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.14       0.14
+  u_in_fifo/wr_gray_sync1_reg_2_/CK (DFFRQXL)                       0.04      0.00       0.14 r
+  u_in_fifo/wr_gray_sync1_reg_2_/Q (DFFRQXL)                        0.03      0.11       0.25 f
+  u_in_fifo/wr_gray_sync1[2] (net)              1         0.00                0.00       0.25 f
+  u_in_fifo/U177/A (CLKBUFX2)                                       0.03      0.00 &     0.25 f
+  u_in_fifo/U177/Y (CLKBUFX2)                                       0.01      0.03       0.28 f
+  u_in_fifo/n131 (net)                          1         0.00                0.00       0.28 f
+  u_in_fifo/wr_gray_sync2_reg_2_/D (DFFRQXL)                        0.01      0.00 &     0.28 f
+  data arrival time                                                                      0.28
+
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.14       0.14
+  clock uncertainty                                                           0.10       0.24
+  u_in_fifo/wr_gray_sync2_reg_2_/CK (DFFRQXL)                                 0.00       0.24 r
+  library hold time                                                           0.01       0.26
+  data required time                                                                     0.26
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     0.26
+  data arrival time                                                                     -0.28
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.02
+
+
+  Startpoint: u_in_fifo/wr_gray_sync1_reg_3_
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: u_in_fifo/wr_gray_sync2_reg_3_
+            (rising edge-triggered flip-flop clocked by clk_core)
+  Path Group: clk_core
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.14       0.14
+  u_in_fifo/wr_gray_sync1_reg_3_/CK (DFFRQXL)                       0.04      0.00       0.14 r
+  u_in_fifo/wr_gray_sync1_reg_3_/Q (DFFRQXL)                        0.03      0.11       0.25 f
+  u_in_fifo/wr_gray_sync1[3] (net)              1         0.00                0.00       0.25 f
+  u_in_fifo/U173/A (CLKBUFX2)                                       0.03      0.00 &     0.25 f
+  u_in_fifo/U173/Y (CLKBUFX2)                                       0.01      0.03       0.28 f
+  u_in_fifo/n130 (net)                          1         0.00                0.00       0.28 f
+  u_in_fifo/wr_gray_sync2_reg_3_/D (DFFRQXL)                        0.01      0.00 &     0.28 f
+  data arrival time                                                                      0.28
+
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.14       0.14
+  clock uncertainty                                                           0.10       0.24
+  u_in_fifo/wr_gray_sync2_reg_3_/CK (DFFRQXL)                                 0.00       0.24 r
+  library hold time                                                           0.01       0.26
+  data required time                                                                     0.26
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     0.26
+  data arrival time                                                                     -0.28
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.02
+
+
+  Startpoint: out_rem_div2_reg_0_
+              (rising edge-triggered flip-flop clocked by clk_div2)
+  Endpoint: out_rem_div2_reg_0_
+            (rising edge-triggered flip-flop clocked by clk_div2)
+  Path Group: clk_div2
+  Path Type: min
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  clock clk_div2 (rise edge)                                   0.00       0.00
+  clock network delay (propagated)                             0.14       0.14
+  out_rem_div2_reg_0_/CK (DFFRQXL)                   0.06      0.00       0.14 r
+  out_rem_div2_reg_0_/Q (DFFRQXL)                    0.06      0.11       0.25 r
+  out_rem_div2[0] (net)          3         0.01                0.00       0.25 r
+  U1443/A0 (OAI21XL)                                 0.06      0.00 &     0.25 r
+  U1443/Y (OAI21XL)                                  0.03      0.03       0.27 f
+  n317 (net)                     1         0.00                0.00       0.27 f
+  out_rem_div2_reg_0_/D (DFFRQXL)                    0.03      0.00 &     0.27 f
+  data arrival time                                                       0.27
+
+  clock clk_div2 (rise edge)                                   0.00       0.00
+  clock network delay (propagated)                             0.14       0.14
+  clock uncertainty                                            0.10       0.24
+  out_rem_div2_reg_0_/CK (DFFRQXL)                             0.00       0.24 r
+  library hold time                                            0.01       0.25
+  data required time                                                      0.25
+  -------------------------------------------------------------------------------
+  data required time                                                      0.25
+  data arrival time                                                      -0.27
+  -------------------------------------------------------------------------------
+  slack (MET)                                                             0.02
+
+
+  Startpoint: out_shift_div2_reg_35_
+              (rising edge-triggered flip-flop clocked by clk_div2)
+  Endpoint: out_shift_div2_reg_67_
+            (rising edge-triggered flip-flop clocked by clk_div2)
+  Path Group: clk_div2
+  Path Type: min
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  clock clk_div2 (rise edge)                                   0.00       0.00
+  clock network delay (propagated)                             0.14       0.14
+  out_shift_div2_reg_35_/CK (DFFRQXL)                0.06      0.00       0.14 r
+  out_shift_div2_reg_35_/Q (DFFRQXL)                 0.03      0.12       0.25 f
+  out_shift_div2[35] (net)       2         0.00                0.00       0.25 f
+  U1215/A1 (AOI222XL)                                0.03      0.00 &     0.25 f
+  U1215/Y (AOI222XL)                                 0.06      0.04       0.30 r
+  n830 (net)                     1         0.00                0.00       0.30 r
+  U1216/A (INVXL)                                    0.06     -0.01 &     0.29 r
+  U1216/Y (INVXL)                                    0.02      0.02       0.30 f
+  n280 (net)                     1         0.00                0.00       0.30 f
+  out_shift_div2_reg_67_/D (DFFRQXL)                 0.02      0.00 &     0.30 f
+  data arrival time                                                       0.30
+
+  clock clk_div2 (rise edge)                                   0.00       0.00
+  clock network delay (propagated)                             0.14       0.14
+  clock uncertainty                                            0.10       0.24
+  out_shift_div2_reg_67_/CK (DFFRQXL)                          0.00       0.24 r
+  library hold time                                            0.01       0.25
+  data required time                                                      0.25
+  -------------------------------------------------------------------------------
+  data required time                                                      0.25
+  data arrival time                                                      -0.30
+  -------------------------------------------------------------------------------
+  slack (MET)                                                             0.05
+
+
+  Startpoint: out_rem_div2_reg_1_
+              (rising edge-triggered flip-flop clocked by clk_div2)
+  Endpoint: out_rem_div2_reg_1_
+            (rising edge-triggered flip-flop clocked by clk_div2)
+  Path Group: clk_div2
+  Path Type: min
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  clock clk_div2 (rise edge)                                   0.00       0.00
+  clock network delay (propagated)                             0.14       0.14
+  out_rem_div2_reg_1_/CK (DFFRQXL)                   0.06      0.00       0.14 r
+  out_rem_div2_reg_1_/Q (DFFRQXL)                    0.03      0.12       0.26 f
+  out_rem_div2[1] (net)          2         0.00                0.00       0.26 f
+  U1444/A1N (OAI2BB1XL)                              0.03      0.00 &     0.26 f
+  U1444/Y (OAI2BB1XL)                                0.03      0.05       0.30 f
+  n316 (net)                     1         0.00                0.00       0.30 f
+  out_rem_div2_reg_1_/D (DFFRQXL)                    0.03      0.00 &     0.30 f
+  data arrival time                                                       0.30
+
+  clock clk_div2 (rise edge)                                   0.00       0.00
+  clock network delay (propagated)                             0.14       0.14
+  clock uncertainty                                            0.10       0.24
+  out_rem_div2_reg_1_/CK (DFFRQXL)                             0.00       0.24 r
+  library hold time                                            0.01       0.25
+  data required time                                                      0.25
+  -------------------------------------------------------------------------------
+  data required time                                                      0.25
+  data arrival time                                                      -0.30
+  -------------------------------------------------------------------------------
+  slack (MET)                                                             0.05
+
+
+  Startpoint: u_in_fifo/rd_gray_sync1_reg_2_
+              (rising edge-triggered flip-flop clocked by clk_in)
+  Endpoint: u_in_fifo/rd_gray_sync2_reg_2_
+            (rising edge-triggered flip-flop clocked by clk_in)
+  Path Group: clk_in
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (propagated)                                            0.05       0.05
+  u_in_fifo/rd_gray_sync1_reg_2_/CK (DFFRQXL)                       0.04      0.00       0.05 r
+  u_in_fifo/rd_gray_sync1_reg_2_/Q (DFFRQXL)                        0.03      0.11       0.16 f
+  u_in_fifo/rd_gray_sync1[2] (net)              1         0.00                0.00       0.16 f
+  u_in_fifo/U45/A (CLKBUFX2)                                        0.03      0.00 &     0.16 f
+  u_in_fifo/U45/Y (CLKBUFX2)                                        0.01      0.03       0.19 f
+  u_in_fifo/n124 (net)                          1         0.00                0.00       0.19 f
+  u_in_fifo/rd_gray_sync2_reg_2_/D (DFFRQXL)                        0.01      0.00 &     0.19 f
+  data arrival time                                                                      0.19
+
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (propagated)                                            0.06       0.06
+  clock uncertainty                                                           0.10       0.16
+  u_in_fifo/rd_gray_sync2_reg_2_/CK (DFFRQXL)                                 0.00       0.16 r
+  library hold time                                                           0.01       0.17
+  data required time                                                                     0.17
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     0.17
+  data arrival time                                                                     -0.19
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.01
+
+
+  Startpoint: u_in_fifo/rd_gray_sync1_reg_0_
+              (rising edge-triggered flip-flop clocked by clk_in)
+  Endpoint: u_in_fifo/rd_gray_sync2_reg_0_
+            (rising edge-triggered flip-flop clocked by clk_in)
+  Path Group: clk_in
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (propagated)                                            0.05       0.05
+  u_in_fifo/rd_gray_sync1_reg_0_/CK (DFFRQXL)                       0.04      0.00       0.05 r
+  u_in_fifo/rd_gray_sync1_reg_0_/Q (DFFRQXL)                        0.02      0.11       0.16 f
+  u_in_fifo/rd_gray_sync1[0] (net)              1         0.00                0.00       0.16 f
+  u_in_fifo/U157/A (CLKBUFX2)                                       0.02      0.00 &     0.16 f
+  u_in_fifo/U157/Y (CLKBUFX2)                                       0.01      0.03       0.19 f
+  u_in_fifo/n128 (net)                          1         0.00                0.00       0.19 f
+  u_in_fifo/rd_gray_sync2_reg_0_/D (DFFRQXL)                        0.01      0.00 &     0.19 f
+  data arrival time                                                                      0.19
+
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (propagated)                                            0.06       0.06
+  clock uncertainty                                                           0.10       0.16
+  u_in_fifo/rd_gray_sync2_reg_0_/CK (DFFRQXL)                                 0.00       0.16 r
+  library hold time                                                           0.01       0.17
+  data required time                                                                     0.17
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     0.17
+  data arrival time                                                                     -0.19
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.01
+
+
+  Startpoint: u_in_fifo/rd_gray_sync1_reg_4_
+              (rising edge-triggered flip-flop clocked by clk_in)
+  Endpoint: u_in_fifo/rd_gray_sync2_reg_4_
+            (rising edge-triggered flip-flop clocked by clk_in)
+  Path Group: clk_in
+  Path Type: min
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (propagated)                                            0.05       0.05
+  u_in_fifo/rd_gray_sync1_reg_4_/CK (DFFRQXL)                       0.04      0.00       0.05 r
+  u_in_fifo/rd_gray_sync1_reg_4_/Q (DFFRQXL)                        0.03      0.11       0.16 f
+  u_in_fifo/rd_gray_sync1[4] (net)              1         0.00                0.00       0.16 f
+  u_in_fifo/U142/A (CLKBUFX2)                                       0.03      0.00 &     0.16 f
+  u_in_fifo/U142/Y (CLKBUFX2)                                       0.01      0.03       0.19 f
+  u_in_fifo/n127 (net)                          1         0.00                0.00       0.19 f
+  u_in_fifo/rd_gray_sync2_reg_4_/D (DFFRQXL)                        0.01      0.00 &     0.19 f
+  data arrival time                                                                      0.19
+
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (propagated)                                            0.06       0.06
+  clock uncertainty                                                           0.10       0.16
+  u_in_fifo/rd_gray_sync2_reg_4_/CK (DFFRQXL)                                 0.00       0.16 r
+  library hold time                                                           0.01       0.17
+  data required time                                                                     0.17
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     0.17
+  data arrival time                                                                     -0.19
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.02
+
+
+1

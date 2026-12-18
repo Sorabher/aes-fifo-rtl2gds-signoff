@@ -1,0 +1,645 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -input_pins
+        -nets
+        -max_paths 3
+        -transition_time
+        -capacitance
+Design : aes_fifo_top
+Version: L-2016.03-SP1
+Date   : Thu Dec 17 12:57:33 2026
+****************************************
+
+ * Some/all delay information is back-annotated.
+
+Operating Conditions: slow   Library: slow
+	Parasitic source    : LPE
+	Parasitic mode      : RealRC
+	Extraction mode     : MIN_MAX
+	Extraction derating : -40/25/125
+
+Information: Percent of Arnoldi-based delays = 10.36%
+
+  Startpoint: u_aes_core/state_reg_reg_61_
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: u_aes_core/state_reg_reg_52_
+            (rising edge-triggered flip-flop clocked by clk_core)
+  Path Group: clk_core
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.32       0.32
+  u_aes_core/state_reg_reg_61_/CK (DFFRQX2)                         0.12      0.00       0.32 r
+  u_aes_core/state_reg_reg_61_/Q (DFFRQX2)                          0.23      0.36       0.68 r
+  u_aes_core/state_reg[61] (net)               11         0.03                0.00       0.68 r
+  u_aes_core/gen_sbox_7__u_sb/in_byte[5] (aes_sbox_13)                        0.00       0.68 r
+  u_aes_core/gen_sbox_7__u_sb/in_byte[5] (net)            0.03                0.00       0.68 r
+  u_aes_core/gen_sbox_7__u_sb/U11/A (NOR3X1)                        0.23      0.01 &     0.70 r
+  u_aes_core/gen_sbox_7__u_sb/U11/Y (NOR3X1)                        0.14      0.13       0.83 f
+  u_aes_core/gen_sbox_7__u_sb/n10 (net)         6         0.01                0.00       0.83 f
+  u_aes_core/gen_sbox_7__u_sb/U10/A (INVXL)                         0.14      0.00 &     0.83 f
+  u_aes_core/gen_sbox_7__u_sb/U10/Y (INVXL)                         0.24      0.17       1.00 r
+  u_aes_core/gen_sbox_7__u_sb/n23 (net)         6         0.02                0.00       1.00 r
+  u_aes_core/gen_sbox_7__u_sb/U225/B (NOR2XL)                       0.24      0.01 &     1.01 r
+  u_aes_core/gen_sbox_7__u_sb/U225/Y (NOR2XL)                       0.17      0.16       1.17 f
+  u_aes_core/gen_sbox_7__u_sb/n242 (net)        3         0.01                0.00       1.17 f
+  u_aes_core/gen_sbox_7__u_sb/U6/C (NOR4BX1)                        0.17      0.00 &     1.17 f
+  u_aes_core/gen_sbox_7__u_sb/U6/Y (NOR4BX1)                        0.24      0.20       1.37 r
+  u_aes_core/gen_sbox_7__u_sb/n169 (net)        2         0.00                0.00       1.37 r
+  u_aes_core/gen_sbox_7__u_sb/U297/A (NAND2XL)                      0.24      0.00 &     1.37 r
+  u_aes_core/gen_sbox_7__u_sb/U297/Y (NAND2XL)                      0.14      0.13       1.50 f
+  u_aes_core/gen_sbox_7__u_sb/n33 (net)         1         0.00                0.00       1.50 f
+  u_aes_core/gen_sbox_7__u_sb/U300/D (NOR4X2)                       0.14      0.02 &     1.52 f
+  u_aes_core/gen_sbox_7__u_sb/U300/Y (NOR4X2)                       0.33      0.25       1.77 r
+  u_aes_core/gen_sbox_7__u_sb/n202 (net)        3         0.01                0.00       1.77 r
+  u_aes_core/gen_sbox_7__u_sb/U65/B (NAND2XL)                       0.33      0.03 &     1.80 r
+  u_aes_core/gen_sbox_7__u_sb/U65/Y (NAND2XL)                       0.16      0.13       1.93 f
+  u_aes_core/gen_sbox_7__u_sb/n329 (net)        2         0.00                0.00       1.93 f
+  u_aes_core/gen_sbox_7__u_sb/U161/B (NOR4XL)                       0.16      0.00 &     1.93 f
+  u_aes_core/gen_sbox_7__u_sb/U161/Y (NOR4XL)                       0.22      0.17       2.10 r
+  u_aes_core/gen_sbox_7__u_sb/n233 (net)        1         0.00                0.00       2.10 r
+  u_aes_core/gen_sbox_7__u_sb/U366/C (NAND3XL)                      0.22      0.00 &     2.10 r
+  u_aes_core/gen_sbox_7__u_sb/U366/Y (NAND3XL)                      0.18      0.15       2.25 f
+  u_aes_core/gen_sbox_7__u_sb/n235 (net)        1         0.00                0.00       2.25 f
+  u_aes_core/gen_sbox_7__u_sb/U3/D (NOR4BX1)                        0.18      0.01 &     2.26 f
+  u_aes_core/gen_sbox_7__u_sb/U3/Y (NOR4BX1)                        0.34      0.27       2.53 r
+  u_aes_core/gen_sbox_7__u_sb/n270 (net)        1         0.01                0.00       2.53 r
+  u_aes_core/gen_sbox_7__u_sb/U371/A0 (OAI211X2)                    0.34      0.07 &     2.60 r
+  u_aes_core/gen_sbox_7__u_sb/U371/Y (OAI211X2)                     0.14      0.13       2.73 f
+  u_aes_core/gen_sbox_7__u_sb/n383 (net)        1         0.01                0.00       2.73 f
+  u_aes_core/gen_sbox_7__u_sb/U389/A (CLKINVX6)                     0.14      0.00 &     2.73 f
+  u_aes_core/gen_sbox_7__u_sb/U389/Y (CLKINVX6)                     0.05      0.05       2.78 r
+  u_aes_core/gen_sbox_7__u_sb/n380 (net)        1         0.01                0.00       2.78 r
+  u_aes_core/gen_sbox_7__u_sb/U134/A (INVX2)                        0.05      0.00 &     2.78 r
+  u_aes_core/gen_sbox_7__u_sb/U134/Y (INVX2)                        0.10      0.07       2.85 f
+  u_aes_core/gen_sbox_7__u_sb/out_byte[4] (net)
+                                                5         0.02                0.00       2.85 f
+  u_aes_core/gen_sbox_7__u_sb/out_byte[4] (aes_sbox_13)                       0.00       2.85 f
+  u_aes_core/sub_state[60] (net)                          0.02                0.00       2.85 f
+  u_aes_core/U74/A (INVXL)                                          0.10      0.00 &     2.85 f
+  u_aes_core/U74/Y (INVXL)                                          0.17      0.12       2.97 r
+  u_aes_core/n611 (net)                         3         0.01                0.00       2.97 r
+  u_aes_core/U1059/B0 (AOI22X4)                                     0.17      0.00 &     2.98 r
+  u_aes_core/U1059/Y (AOI22X4)                                      0.13      0.09       3.07 f
+  u_aes_core/n738 (net)                         4         0.01                0.00       3.07 f
+  u_aes_core/U1531/A (INVXL)                                        0.13      0.01 &     3.08 f
+  u_aes_core/U1531/Y (INVXL)                                        0.07      0.07       3.16 r
+  u_aes_core/n735 (net)                         2         0.00                0.00       3.16 r
+  u_aes_core/U1564/B1 (AOI22XL)                                     0.07      0.00 &     3.16 r
+  u_aes_core/U1564/Y (AOI22XL)                                      0.14      0.11       3.27 f
+  u_aes_core/n739 (net)                         1         0.00                0.00       3.27 f
+  u_aes_core/U362/B (XNOR2X1)                                       0.14      0.01 &     3.28 f
+  u_aes_core/U362/Y (XNOR2X1)                                       0.20      0.14       3.42 r
+  u_aes_core/n742 (net)                         2         0.00                0.00       3.42 r
+  u_aes_core/U363/A1 (OAI21XL)                                      0.20      0.01 &     3.44 r
+  u_aes_core/U363/Y (OAI21XL)                                       0.16      0.12       3.55 f
+  u_aes_core/n741 (net)                         1         0.00                0.00       3.55 f
+  u_aes_core/U779/B0 (AOI21XL)                                      0.16      0.01 &     3.57 f
+  u_aes_core/U779/Y (AOI21XL)                                       0.11      0.10       3.67 r
+  u_aes_core/n745 (net)                         1         0.00                0.00       3.67 r
+  u_aes_core/U778/B0 (AOI211XL)                                     0.11      0.00 &     3.67 r
+  u_aes_core/U778/Y (AOI211XL)                                      0.18      0.07       3.74 f
+  u_aes_core/n747 (net)                         2         0.00                0.00       3.74 f
+  u_aes_core/U1566/A1 (AOI32XL)                                     0.18      0.00 &     3.74 f
+  u_aes_core/U1566/Y (AOI32XL)                                      0.12      0.14       3.87 r
+  u_aes_core/n1637 (net)                        1         0.00                0.00       3.87 r
+  u_aes_core/state_reg_reg_52_/D (DFFRQXL)                          0.12      0.01 &     3.88 r
+  data arrival time                                                                      3.88
+
+  clock clk_core (rise edge)                                                  4.00       4.00
+  clock network delay (propagated)                                            0.32       4.32
+  clock uncertainty                                                          -0.30       4.02
+  u_aes_core/state_reg_reg_52_/CK (DFFRQXL)                                   0.00       4.02 r
+  library setup time                                                         -0.14       3.88
+  data required time                                                                     3.88
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     3.88
+  data arrival time                                                                     -3.88
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: u_aes_core/rk_reg_reg_22_
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: u_aes_core/ciphertext_reg_26_
+            (rising edge-triggered flip-flop clocked by clk_core)
+  Path Group: clk_core
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.34       0.34
+  u_aes_core/rk_reg_reg_22_/CK (DFFRHQX4)                           0.15      0.00       0.34 r
+  u_aes_core/rk_reg_reg_22_/Q (DFFRHQX4)                            0.14      0.22       0.56 r
+  u_aes_core/rk_reg[22] (net)                   9         0.03                0.00       0.56 r
+  u_aes_core/u_key_exp/rk_in[22] (aes_key_expand)                             0.00       0.56 r
+  u_aes_core/u_key_exp/rk_in[22] (net)                    0.03                0.00       0.56 r
+  u_aes_core/u_key_exp/u_ksb0/in_byte[6] (aes_sbox_4)                         0.00       0.56 r
+  u_aes_core/u_key_exp/u_ksb0/in_byte[6] (net)            0.03                0.00       0.56 r
+  u_aes_core/u_key_exp/u_ksb0/U19/A (INVXL)                         0.14      0.00 &     0.56 r
+  u_aes_core/u_key_exp/u_ksb0/U19/Y (INVXL)                         0.12      0.11       0.67 f
+  u_aes_core/u_key_exp/u_ksb0/n9 (net)          4         0.01                0.00       0.67 f
+  u_aes_core/u_key_exp/u_ksb0/U46/B (NAND2XL)                       0.12      0.00 &     0.67 f
+  u_aes_core/u_key_exp/u_ksb0/U46/Y (NAND2XL)                       0.21      0.15       0.82 r
+  u_aes_core/u_key_exp/u_ksb0/n73 (net)         6         0.01                0.00       0.82 r
+  u_aes_core/u_key_exp/u_ksb0/U159/A (INVXL)                        0.21      0.00 &     0.82 r
+  u_aes_core/u_key_exp/u_ksb0/U159/Y (INVXL)                        0.14      0.13       0.95 f
+  u_aes_core/u_key_exp/u_ksb0/n207 (net)        5         0.01                0.00       0.95 f
+  u_aes_core/u_key_exp/u_ksb0/U34/B (NAND2XL)                       0.14      0.00 &     0.95 f
+  u_aes_core/u_key_exp/u_ksb0/U34/Y (NAND2XL)                       0.17      0.14       1.09 r
+  u_aes_core/u_key_exp/u_ksb0/n225 (net)        3         0.01                0.00       1.09 r
+  u_aes_core/u_key_exp/u_ksb0/U57/A (INVXL)                         0.17      0.00 &     1.10 r
+  u_aes_core/u_key_exp/u_ksb0/U57/Y (INVXL)                         0.14      0.12       1.22 f
+  u_aes_core/u_key_exp/u_ksb0/n208 (net)        3         0.01                0.00       1.22 f
+  u_aes_core/u_key_exp/u_ksb0/U157/B (NOR3XL)                       0.14      0.00 &     1.22 f
+  u_aes_core/u_key_exp/u_ksb0/U157/Y (NOR3XL)                       0.32      0.23       1.45 r
+  u_aes_core/u_key_exp/u_ksb0/n68 (net)         3         0.01                0.00       1.45 r
+  u_aes_core/u_key_exp/u_ksb0/U304/A (NAND3XL)                      0.32      0.01 &     1.46 r
+  u_aes_core/u_key_exp/u_ksb0/U304/Y (NAND3XL)                      0.20      0.18       1.64 f
+  u_aes_core/u_key_exp/u_ksb0/n242 (net)        2         0.00                0.00       1.64 f
+  u_aes_core/u_key_exp/u_ksb0/U85/C (NOR3XL)                        0.20      0.01 &     1.65 f
+  u_aes_core/u_key_exp/u_ksb0/U85/Y (NOR3XL)                        0.21      0.17       1.82 r
+  u_aes_core/u_key_exp/u_ksb0/n8 (net)          1         0.00                0.00       1.82 r
+  u_aes_core/u_key_exp/u_ksb0/U305/C (NAND3XL)                      0.21      0.02 &     1.84 r
+  u_aes_core/u_key_exp/u_ksb0/U305/Y (NAND3XL)                      0.28      0.21       2.06 f
+  u_aes_core/u_key_exp/u_ksb0/n129 (net)        2         0.01                0.00       2.06 f
+  u_aes_core/u_key_exp/u_ksb0/U143/C (NOR4X2)                       0.28      0.03 &     2.08 f
+  u_aes_core/u_key_exp/u_ksb0/U143/Y (NOR4X2)                       0.25      0.21       2.29 r
+  u_aes_core/u_key_exp/u_ksb0/n10 (net)         1         0.00                0.00       2.29 r
+  u_aes_core/u_key_exp/u_ksb0/U306/C0 (OAI211XL)                    0.25      0.02 &     2.32 r
+  u_aes_core/u_key_exp/u_ksb0/U306/Y (OAI211XL)                     0.25      0.21       2.53 f
+  u_aes_core/u_key_exp/u_ksb0/n30 (net)         1         0.00                0.00       2.53 f
+  u_aes_core/u_key_exp/u_ksb0/U248/A1 (AOI211XL)                    0.25      0.04 &     2.57 f
+  u_aes_core/u_key_exp/u_ksb0/U248/Y (AOI211XL)                     0.33      0.27       2.84 r
+  u_aes_core/u_key_exp/u_ksb0/n37 (net)         2         0.00                0.00       2.84 r
+  u_aes_core/u_key_exp/u_ksb0/U185/A1 (AOI32X2)                     0.33      0.00 &     2.84 r
+  u_aes_core/u_key_exp/u_ksb0/U185/Y (AOI32X2)                      0.23      0.19       3.02 f
+  u_aes_core/u_key_exp/u_ksb0/out_byte[2] (net)
+                                                1         0.01                0.00       3.02 f
+  u_aes_core/u_key_exp/u_ksb0/out_byte[2] (aes_sbox_4)                        0.00       3.02 f
+  u_aes_core/u_key_exp/sub_w[26] (net)                    0.01                0.00       3.02 f
+  u_aes_core/u_key_exp/U74/B (XNOR2X4)                              0.23      0.00 &     3.02 f
+  u_aes_core/u_key_exp/U74/Y (XNOR2X4)                              0.22      0.16       3.18 r
+  u_aes_core/u_key_exp/rk_out[122] (net)        4         0.02                0.00       3.18 r
+  u_aes_core/u_key_exp/U58/A (XOR2X8)                               0.22      0.01 &     3.20 r
+  u_aes_core/u_key_exp/U58/Y (XOR2X8)                               0.17      0.11       3.31 r
+  u_aes_core/u_key_exp/rk_out[90] (net)         4         0.02                0.00       3.31 r
+  u_aes_core/u_key_exp/U123/A (XOR2X8)                              0.17      0.01 &     3.32 r
+  u_aes_core/u_key_exp/U123/Y (XOR2X8)                              0.18      0.11       3.42 r
+  u_aes_core/u_key_exp/rk_out[58] (net)         3         0.02                0.00       3.42 r
+  u_aes_core/u_key_exp/U135/B (XOR2X3)                              0.18      0.01 &     3.43 r
+  u_aes_core/u_key_exp/U135/Y (XOR2X3)                              0.24      0.16       3.59 r
+  u_aes_core/u_key_exp/rk_out[26] (net)         2         0.02                0.00       3.59 r
+  u_aes_core/u_key_exp/rk_out[26] (aes_key_expand)                            0.00       3.59 r
+  u_aes_core/next_rk[26] (net)                            0.02                0.00       3.59 r
+  u_aes_core/U273/A (XNOR2X2)                                       0.24      0.01 &     3.61 r
+  u_aes_core/U273/Y (XNOR2X2)                                       0.15      0.16       3.77 f
+  u_aes_core/n535 (net)                         2         0.01                0.00       3.77 f
+  u_aes_core/U679/B1 (AOI2BB2XL)                                    0.15      0.00 &     3.77 f
+  u_aes_core/U679/Y (AOI2BB2XL)                                     0.11      0.11       3.88 r
+  u_aes_core/n1849 (net)                        1         0.00                0.00       3.88 r
+  u_aes_core/ciphertext_reg_26_/D (DFFRQXL)                         0.11      0.00 &     3.89 r
+  data arrival time                                                                      3.89
+
+  clock clk_core (rise edge)                                                  4.00       4.00
+  clock network delay (propagated)                                            0.32       4.32
+  clock uncertainty                                                          -0.30       4.02
+  u_aes_core/ciphertext_reg_26_/CK (DFFRQXL)                                  0.00       4.02 r
+  library setup time                                                         -0.13       3.89
+  data required time                                                                     3.89
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     3.89
+  data arrival time                                                                     -3.89
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: u_aes_core/state_reg_reg_51_
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: u_aes_core/state_reg_reg_89_
+            (rising edge-triggered flip-flop clocked by clk_core)
+  Path Group: clk_core
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                                  0.00       0.00
+  clock network delay (propagated)                                            0.33       0.33
+  u_aes_core/state_reg_reg_51_/CK (DFFRQX2)                         0.14      0.00       0.33 r
+  u_aes_core/state_reg_reg_51_/Q (DFFRQX2)                          0.14      0.37       0.70 f
+  u_aes_core/state_reg[51] (net)                6         0.02                0.00       0.70 f
+  u_aes_core/gen_sbox_6__u_sb/in_byte[3] (aes_sbox_14)                        0.00       0.70 f
+  u_aes_core/gen_sbox_6__u_sb/in_byte[3] (net)            0.02                0.00       0.70 f
+  u_aes_core/gen_sbox_6__u_sb/U248/C (NAND3XL)                      0.14      0.01 &     0.70 f
+  u_aes_core/gen_sbox_6__u_sb/U248/Y (NAND3XL)                      0.15      0.12       0.83 r
+  u_aes_core/gen_sbox_6__u_sb/n4 (net)          3         0.01                0.00       0.83 r
+  u_aes_core/gen_sbox_6__u_sb/U52/A (INVXL)                         0.15      0.00 &     0.83 r
+  u_aes_core/gen_sbox_6__u_sb/U52/Y (INVXL)                         0.15      0.13       0.96 f
+  u_aes_core/gen_sbox_6__u_sb/n40 (net)         6         0.01                0.00       0.96 f
+  u_aes_core/gen_sbox_6__u_sb/U14/B (NAND2XL)                       0.15      0.01 &     0.97 f
+  u_aes_core/gen_sbox_6__u_sb/U14/Y (NAND2XL)                       0.17      0.13       1.10 r
+  u_aes_core/gen_sbox_6__u_sb/n90 (net)         3         0.01                0.00       1.10 r
+  u_aes_core/gen_sbox_6__u_sb/U192/B0 (OAI21XL)                     0.17      0.02 &     1.12 r
+  u_aes_core/gen_sbox_6__u_sb/U192/Y (OAI21XL)                      0.32      0.23       1.34 f
+  u_aes_core/gen_sbox_6__u_sb/n231 (net)        4         0.01                0.00       1.34 f
+  u_aes_core/gen_sbox_6__u_sb/U332/A (OR3XL)                        0.32      0.02 &     1.37 f
+  u_aes_core/gen_sbox_6__u_sb/U332/Y (OR3XL)                        0.07      0.21       1.58 f
+  u_aes_core/gen_sbox_6__u_sb/n105 (net)        1         0.00                0.00       1.58 f
+  u_aes_core/gen_sbox_6__u_sb/U99/D (NOR4XL)                        0.07      0.00 &     1.58 f
+  u_aes_core/gen_sbox_6__u_sb/U99/Y (NOR4XL)                        0.29      0.22       1.80 r
+  u_aes_core/gen_sbox_6__u_sb/n106 (net)        1         0.00                0.00       1.80 r
+  u_aes_core/gen_sbox_6__u_sb/U333/B (NAND3X2)                      0.29      0.02 &     1.82 r
+  u_aes_core/gen_sbox_6__u_sb/U333/Y (NAND3X2)                      0.16      0.13       1.95 f
+  u_aes_core/gen_sbox_6__u_sb/n303 (net)        2         0.01                0.00       1.95 f
+  u_aes_core/gen_sbox_6__u_sb/U159/B (NOR4XL)                       0.16      0.02 &     1.97 f
+  u_aes_core/gen_sbox_6__u_sb/U159/Y (NOR4XL)                       0.21      0.17       2.14 r
+  u_aes_core/gen_sbox_6__u_sb/n305 (net)        1         0.00                0.00       2.14 r
+  u_aes_core/gen_sbox_6__u_sb/U157/A2 (AOI31XL)                     0.21      0.03 &     2.16 r
+  u_aes_core/gen_sbox_6__u_sb/U157/Y (AOI31XL)                      0.17      0.14       2.30 f
+  u_aes_core/gen_sbox_6__u_sb/n308 (net)        1         0.00                0.00       2.30 f
+  u_aes_core/gen_sbox_6__u_sb/U75/C0 (AOI211XL)                     0.17      0.00 &     2.30 f
+  u_aes_core/gen_sbox_6__u_sb/U75/Y (AOI211XL)                      0.33      0.24       2.54 r
+  u_aes_core/gen_sbox_6__u_sb/n320 (net)        2         0.01                0.00       2.54 r
+  u_aes_core/gen_sbox_6__u_sb/U376/A1 (AOI32X2)                     0.33      0.00 &     2.54 r
+  u_aes_core/gen_sbox_6__u_sb/U376/Y (AOI32X2)                      0.17      0.14       2.68 f
+  u_aes_core/gen_sbox_6__u_sb/n384 (net)        1         0.00                0.00       2.68 f
+  u_aes_core/gen_sbox_6__u_sb/U240/A (INVX2)                        0.17      0.01 &     2.69 f
+  u_aes_core/gen_sbox_6__u_sb/U240/Y (INVX2)                        0.07      0.07       2.76 r
+  u_aes_core/gen_sbox_6__u_sb/n321 (net)        1         0.00                0.00       2.76 r
+  u_aes_core/gen_sbox_6__u_sb/U343/A (INVX2)                        0.07      0.01 &     2.77 r
+  u_aes_core/gen_sbox_6__u_sb/U343/Y (INVX2)                        0.11      0.09       2.86 f
+  u_aes_core/gen_sbox_6__u_sb/out_byte[0] (net)
+                                                4         0.03                0.00       2.86 f
+  u_aes_core/gen_sbox_6__u_sb/out_byte[0] (aes_sbox_14)                       0.00       2.86 f
+  u_aes_core/sub_state[48] (net)                          0.03                0.00       2.86 f
+  u_aes_core/U86/A (INVX2)                                          0.11      0.00 &     2.86 f
+  u_aes_core/U86/Y (INVX2)                                          0.09      0.08       2.94 r
+  u_aes_core/n966 (net)                         4         0.01                0.00       2.94 r
+  u_aes_core/U991/B1 (AOI22X4)                                      0.09      0.00 &     2.94 r
+  u_aes_core/U991/Y (AOI22X4)                                       0.11      0.07       3.02 f
+  u_aes_core/n1034 (net)                        4         0.01                0.00       3.02 f
+  u_aes_core/U992/A (INVXL)                                         0.11      0.00 &     3.02 f
+  u_aes_core/U992/Y (INVXL)                                         0.08      0.07       3.09 r
+  u_aes_core/n1031 (net)                        2         0.00                0.00       3.09 r
+  u_aes_core/U1700/B1 (AOI22XL)                                     0.08      0.00 &     3.09 r
+  u_aes_core/U1700/Y (AOI22XL)                                      0.14      0.11       3.20 f
+  u_aes_core/n1035 (net)                        1         0.00                0.00       3.20 f
+  u_aes_core/U210/B (XNOR2XL)                                       0.14      0.00 &     3.20 f
+  u_aes_core/U210/Y (XNOR2XL)                                       0.12      0.15       3.35 f
+  u_aes_core/n1038 (net)                        2         0.00                0.00       3.35 f
+  u_aes_core/U211/A1 (OAI21XL)                                      0.12      0.00 &     3.35 f
+  u_aes_core/U211/Y (OAI21XL)                                       0.11      0.10       3.45 r
+  u_aes_core/n1037 (net)                        1         0.00                0.00       3.45 r
+  u_aes_core/U591/B0 (AOI21XL)                                      0.11      0.01 &     3.45 r
+  u_aes_core/U591/Y (AOI21XL)                                       0.19      0.08       3.54 f
+  u_aes_core/n1040 (net)                        1         0.01                0.00       3.54 f
+  u_aes_core/U590/B0 (AOI211XL)                                     0.19      0.02 &     3.55 f
+  u_aes_core/U590/Y (AOI211XL)                                      0.35      0.24       3.79 r
+  u_aes_core/n1043 (net)                        2         0.01                0.00       3.79 r
+  u_aes_core/U1702/A1 (AOI32X2)                                     0.35      0.00 &     3.79 r
+  u_aes_core/U1702/Y (AOI32X2)                                      0.14      0.13       3.92 f
+  u_aes_core/n1600 (net)                        1         0.00                0.00       3.92 f
+  u_aes_core/state_reg_reg_89_/D (DFFRHQX4)                         0.14      0.01 &     3.92 f
+  data arrival time                                                                      3.92
+
+  clock clk_core (rise edge)                                                  4.00       4.00
+  clock network delay (propagated)                                            0.33       4.33
+  clock uncertainty                                                          -0.30       4.03
+  u_aes_core/state_reg_reg_89_/CK (DFFRHQX4)                                  0.00       4.03 r
+  library setup time                                                         -0.10       3.93
+  data required time                                                                     3.93
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     3.93
+  data arrival time                                                                     -3.92
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            0.00
+
+
+  Startpoint: out_toggle_core_reg
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: out_shift_div2_reg_101_
+            (rising edge-triggered flip-flop clocked by clk_div2)
+  Path Group: clk_div2
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                   4.00       4.00
+  clock network delay (propagated)                             0.33       4.33
+  out_toggle_core_reg/CK (DFFRQXL)                   0.09      0.00       4.33 r
+  out_toggle_core_reg/Q (DFFRQXL)                    0.23      0.41       4.74 f
+  out_toggle_core (net)          3         0.02                0.00       4.74 f
+  U798/A (CLKXOR2X2)                                 0.23      0.03 &     4.77 f
+  U798/Y (CLKXOR2X2)                                 0.22      0.25       5.02 r
+  n900 (net)                     2         0.03                0.00       5.02 r
+  U797/B (NAND2X1)                                   0.22      0.01 &     5.04 r
+  U797/Y (NAND2X1)                                   0.36      0.26       5.30 f
+  n911 (net)                     6         0.02                0.00       5.30 f
+  U47/A (INVX2)                                      0.36      0.00 &     5.30 f
+  U47/Y (INVX2)                                      0.43      0.33       5.63 r
+  n48 (net)                     34         0.06                0.00       5.63 r
+  U790/B (OR2X1)                                     0.43      0.00 &     5.63 r
+  U790/Y (OR2X1)                                     0.27      0.26       5.89 r
+  n915 (net)                     5         0.03                0.00       5.89 r
+  U55/A (INVX2)                                      0.27      0.00 &     5.89 r
+  U55/Y (INVX2)                                      0.27      0.22       6.12 f
+  n56 (net)                     34         0.06                0.00       6.12 f
+  U1263/C1 (AOI222XL)                                0.27      0.01 &     6.13 f
+  U1263/Y (AOI222XL)                                 0.28      0.28       6.40 r
+  n857 (net)                     1         0.00                0.00       6.40 r
+  U1264/A (INVXL)                                    0.28      0.07 &     6.47 r
+  U1264/Y (INVXL)                                    0.08      0.07       6.54 f
+  n246 (net)                     1         0.00                0.00       6.54 f
+  out_shift_div2_reg_101_/D (DFFRQXL)                0.08      0.00 &     6.54 f
+  data arrival time                                                       6.54
+
+  clock clk_div2 (rise edge)                                   8.00       8.00
+  clock network delay (propagated)                             0.31       8.31
+  clock uncertainty                                           -0.30       8.01
+  out_shift_div2_reg_101_/CK (DFFRQXL)                         0.00       8.01 r
+  library setup time                                          -0.01       8.00
+  data required time                                                      8.00
+  -------------------------------------------------------------------------------
+  data required time                                                      8.00
+  data arrival time                                                      -6.54
+  -------------------------------------------------------------------------------
+  slack (MET)                                                             1.47
+
+
+  Startpoint: out_toggle_core_reg
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: out_shift_div2_reg_75_
+            (rising edge-triggered flip-flop clocked by clk_div2)
+  Path Group: clk_div2
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                   4.00       4.00
+  clock network delay (propagated)                             0.33       4.33
+  out_toggle_core_reg/CK (DFFRQXL)                   0.09      0.00       4.33 r
+  out_toggle_core_reg/Q (DFFRQXL)                    0.23      0.41       4.74 f
+  out_toggle_core (net)          3         0.02                0.00       4.74 f
+  U798/A (CLKXOR2X2)                                 0.23      0.03 &     4.77 f
+  U798/Y (CLKXOR2X2)                                 0.24      0.29       5.06 f
+  n900 (net)                     2         0.03                0.00       5.06 f
+  U797/B (NAND2X1)                                   0.24      0.02 &     5.08 f
+  U797/Y (NAND2X1)                                   0.23      0.19       5.27 r
+  n911 (net)                     6         0.02                0.00       5.27 r
+  U47/A (INVX2)                                      0.23      0.00 &     5.27 r
+  U47/Y (INVX2)                                      0.26      0.21       5.48 f
+  n48 (net)                     34         0.06                0.00       5.48 f
+  U790/B (OR2X1)                                     0.26      0.00 &     5.48 f
+  U790/Y (OR2X1)                                     0.25      0.29       5.78 f
+  n915 (net)                     5         0.03                0.00       5.78 f
+  U51/A (INVX2)                                      0.25      0.00 &     5.78 f
+  U51/Y (INVX2)                                      0.46      0.32       6.10 r
+  n52 (net)                     37         0.06                0.00       6.10 r
+  U1299/C1 (AOI222XL)                                0.46      0.01 &     6.11 r
+  U1299/Y (AOI222XL)                                 0.22      0.20       6.31 f
+  n880 (net)                     1         0.00                0.00       6.31 f
+  U1300/A (INVXL)                                    0.22      0.02 &     6.33 f
+  U1300/Y (INVXL)                                    0.08      0.07       6.40 r
+  n272 (net)                     1         0.00                0.00       6.40 r
+  out_shift_div2_reg_75_/D (DFFRQXL)                 0.08      0.00 &     6.40 r
+  data arrival time                                                       6.40
+
+  clock clk_div2 (rise edge)                                   8.00       8.00
+  clock network delay (propagated)                             0.30       8.30
+  clock uncertainty                                           -0.30       8.00
+  out_shift_div2_reg_75_/CK (DFFRQXL)                          0.00       8.00 r
+  library setup time                                          -0.13       7.87
+  data required time                                                      7.87
+  -------------------------------------------------------------------------------
+  data required time                                                      7.87
+  data arrival time                                                      -6.40
+  -------------------------------------------------------------------------------
+  slack (MET)                                                             1.47
+
+
+  Startpoint: out_toggle_core_reg
+              (rising edge-triggered flip-flop clocked by clk_core)
+  Endpoint: out_shift_div2_reg_78_
+            (rising edge-triggered flip-flop clocked by clk_div2)
+  Path Group: clk_div2
+  Path Type: max
+
+  Point                        Fanout       Cap     Trans      Incr       Path
+  -------------------------------------------------------------------------------
+  clock clk_core (rise edge)                                   4.00       4.00
+  clock network delay (propagated)                             0.33       4.33
+  out_toggle_core_reg/CK (DFFRQXL)                   0.09      0.00       4.33 r
+  out_toggle_core_reg/Q (DFFRQXL)                    0.23      0.41       4.74 f
+  out_toggle_core (net)          3         0.02                0.00       4.74 f
+  U798/A (CLKXOR2X2)                                 0.23      0.03 &     4.77 f
+  U798/Y (CLKXOR2X2)                                 0.24      0.29       5.06 f
+  n900 (net)                     2         0.03                0.00       5.06 f
+  U797/B (NAND2X1)                                   0.24      0.02 &     5.08 f
+  U797/Y (NAND2X1)                                   0.23      0.19       5.27 r
+  n911 (net)                     6         0.02                0.00       5.27 r
+  U47/A (INVX2)                                      0.23      0.00 &     5.27 r
+  U47/Y (INVX2)                                      0.26      0.21       5.48 f
+  n48 (net)                     34         0.06                0.00       5.48 f
+  U790/B (OR2X1)                                     0.26      0.00 &     5.48 f
+  U790/Y (OR2X1)                                     0.25      0.29       5.78 f
+  n915 (net)                     5         0.03                0.00       5.78 f
+  U51/A (INVX2)                                      0.25      0.00 &     5.78 f
+  U51/Y (INVX2)                                      0.46      0.32       6.10 r
+  n52 (net)                     37         0.06                0.00       6.10 r
+  U1294/C1 (AOI222XL)                                0.46      0.01 &     6.11 r
+  U1294/Y (AOI222XL)                                 0.22      0.21       6.31 f
+  n877 (net)                     1         0.00                0.00       6.31 f
+  U844/A (INVXL)                                     0.22      0.01 &     6.33 f
+  U844/Y (INVXL)                                     0.07      0.06       6.39 r
+  n269 (net)                     1         0.00                0.00       6.39 r
+  out_shift_div2_reg_78_/D (DFFRQXL)                 0.07      0.00 &     6.39 r
+  data arrival time                                                       6.39
+
+  clock clk_div2 (rise edge)                                   8.00       8.00
+  clock network delay (propagated)                             0.30       8.30
+  clock uncertainty                                           -0.30       8.00
+  out_shift_div2_reg_78_/CK (DFFRQXL)                          0.00       8.00 r
+  library setup time                                          -0.13       7.87
+  data required time                                                      7.87
+  -------------------------------------------------------------------------------
+  data required time                                                      7.87
+  data arrival time                                                      -6.39
+  -------------------------------------------------------------------------------
+  slack (MET)                                                             1.48
+
+
+  Startpoint: din_valid (input port clocked by clk_in)
+  Endpoint: u_in_fifo/wr_gray_reg_2_
+            (rising edge-triggered flip-flop clocked by clk_in)
+  Path Group: clk_in
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  input external delay                                                        4.00       4.00 r
+  din_valid (in)                                                    0.03      0.01       4.01 r
+  din_valid (net)                               1         0.01                0.00       4.01 r
+  u_in_fifo/wr_en (async_fifo_DATA_WIDTH32_ADDR_WIDTH4)                       0.00       4.01 r
+  u_in_fifo/wr_en (net)                                   0.01                0.00       4.01 r
+  u_in_fifo/U61/AN (NOR2BX1)                                        0.03      0.00 &     4.02 r
+  u_in_fifo/U61/Y (NOR2BX1)                                         0.36      0.24       4.25 r
+  u_in_fifo/n11 (net)                           3         0.02                0.00       4.25 r
+  u_in_fifo/U67/AN (NOR2BX1)                                        0.36      0.00 &     4.25 r
+  u_in_fifo/U67/Y (NOR2BX1)                                         0.20      0.19       4.45 r
+  u_in_fifo/n151 (net)                          4         0.01                0.00       4.45 r
+  u_in_fifo/U50/B (NAND2X1)                                         0.20      0.00 &     4.45 r
+  u_in_fifo/U50/Y (NAND2X1)                                         0.36      0.25       4.70 f
+  u_in_fifo/n150 (net)                          5         0.02                0.00       4.70 f
+  u_in_fifo/U90/B (NOR2XL)                                          0.36      0.00 &     4.70 f
+  u_in_fifo/U90/Y (NOR2XL)                                          0.18      0.16       4.86 r
+  u_in_fifo/n137 (net)                          2         0.00                0.00       4.86 r
+  u_in_fifo/U82/A (INVXL)                                           0.18      0.00 &     4.86 r
+  u_in_fifo/U82/Y (INVXL)                                           0.23      0.18       5.04 f
+  u_in_fifo/n152 (net)                          3         0.02                0.00       5.04 f
+  u_in_fifo/U183/A (NOR2X6)                                         0.23      0.00 &     5.04 f
+  u_in_fifo/U183/Y (NOR2X6)                                         0.49      0.32 @     5.36 r
+  u_in_fifo/n48 (net)                          41         0.09                0.00       5.36 r
+  u_in_fifo/U220/A (BUFX2)                                          0.49      0.00 @     5.37 r
+  u_in_fifo/U220/Y (BUFX2)                                          0.43      0.32       5.69 r
+  u_in_fifo/n113 (net)                         25         0.06                0.00       5.69 r
+  u_in_fifo/U765/B (NOR2BXL)                                        0.43      0.01 &     5.70 r
+  u_in_fifo/U765/Y (NOR2BXL)                                        0.22      0.21       5.90 f
+  u_in_fifo/n163 (net)                          3         0.01                0.00       5.90 f
+  u_in_fifo/U781/B1 (AOI22XL)                                       0.22      0.00 &     5.91 f
+  u_in_fifo/U781/Y (AOI22XL)                                        0.26      0.22       6.13 r
+  u_in_fifo/wr_gray_next[2] (net)               1         0.01                0.00       6.13 r
+  u_in_fifo/wr_gray_reg_2_/D (DFFRQXL)                              0.26      0.05 &     6.18 r
+  data arrival time                                                                      6.18
+
+  clock clk_in (rise edge)                                                   10.00      10.00
+  clock network delay (propagated)                                            0.13      10.13
+  clock uncertainty                                                          -0.30       9.83
+  u_in_fifo/wr_gray_reg_2_/CK (DFFRQXL)                                       0.00       9.83 r
+  library setup time                                                         -0.17       9.67
+  data required time                                                                     9.67
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     9.67
+  data arrival time                                                                     -6.18
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            3.48
+
+
+  Startpoint: din_valid (input port clocked by clk_in)
+  Endpoint: u_in_fifo/wr_gray_reg_3_
+            (rising edge-triggered flip-flop clocked by clk_in)
+  Path Group: clk_in
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  input external delay                                                        4.00       4.00 r
+  din_valid (in)                                                    0.03      0.01       4.01 r
+  din_valid (net)                               1         0.01                0.00       4.01 r
+  u_in_fifo/wr_en (async_fifo_DATA_WIDTH32_ADDR_WIDTH4)                       0.00       4.01 r
+  u_in_fifo/wr_en (net)                                   0.01                0.00       4.01 r
+  u_in_fifo/U61/AN (NOR2BX1)                                        0.03      0.00 &     4.02 r
+  u_in_fifo/U61/Y (NOR2BX1)                                         0.36      0.24       4.25 r
+  u_in_fifo/n11 (net)                           3         0.02                0.00       4.25 r
+  u_in_fifo/U67/AN (NOR2BX1)                                        0.36      0.00 &     4.25 r
+  u_in_fifo/U67/Y (NOR2BX1)                                         0.20      0.19       4.45 r
+  u_in_fifo/n151 (net)                          4         0.01                0.00       4.45 r
+  u_in_fifo/U50/B (NAND2X1)                                         0.20      0.00 &     4.45 r
+  u_in_fifo/U50/Y (NAND2X1)                                         0.36      0.25       4.70 f
+  u_in_fifo/n150 (net)                          5         0.02                0.00       4.70 f
+  u_in_fifo/U90/B (NOR2XL)                                          0.36      0.00 &     4.70 f
+  u_in_fifo/U90/Y (NOR2XL)                                          0.18      0.16       4.86 r
+  u_in_fifo/n137 (net)                          2         0.00                0.00       4.86 r
+  u_in_fifo/U82/A (INVXL)                                           0.18      0.00 &     4.86 r
+  u_in_fifo/U82/Y (INVXL)                                           0.23      0.18       5.04 f
+  u_in_fifo/n152 (net)                          3         0.02                0.00       5.04 f
+  u_in_fifo/U183/A (NOR2X6)                                         0.23      0.00 &     5.04 f
+  u_in_fifo/U183/Y (NOR2X6)                                         0.49      0.32 @     5.36 r
+  u_in_fifo/n48 (net)                          41         0.09                0.00       5.36 r
+  u_in_fifo/U220/A (BUFX2)                                          0.49      0.00 @     5.37 r
+  u_in_fifo/U220/Y (BUFX2)                                          0.43      0.32       5.69 r
+  u_in_fifo/n113 (net)                         25         0.06                0.00       5.69 r
+  u_in_fifo/U765/B (NOR2BXL)                                        0.43      0.01 &     5.70 r
+  u_in_fifo/U765/Y (NOR2BXL)                                        0.22      0.21       5.90 f
+  u_in_fifo/n163 (net)                          3         0.01                0.00       5.90 f
+  u_in_fifo/U779/B0 (OAI22XL)                                       0.22      0.00 &     5.91 f
+  u_in_fifo/U779/Y (OAI22XL)                                        0.28      0.21       6.11 r
+  u_in_fifo/wr_gray_next[3] (net)               1         0.01                0.00       6.11 r
+  u_in_fifo/wr_gray_reg_3_/D (DFFRQXL)                              0.28      0.02 &     6.14 r
+  data arrival time                                                                      6.14
+
+  clock clk_in (rise edge)                                                   10.00      10.00
+  clock network delay (propagated)                                            0.11      10.11
+  clock uncertainty                                                          -0.30       9.81
+  u_in_fifo/wr_gray_reg_3_/CK (DFFRQXL)                                       0.00       9.81 r
+  library setup time                                                         -0.18       9.63
+  data required time                                                                     9.63
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     9.63
+  data arrival time                                                                     -6.14
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            3.50
+
+
+  Startpoint: din_valid (input port clocked by clk_in)
+  Endpoint: u_in_fifo/mem_reg_2__18_
+            (rising edge-triggered flip-flop clocked by clk_in)
+  Path Group: clk_in
+  Path Type: max
+
+  Point                                       Fanout       Cap     Trans      Incr       Path
+  ----------------------------------------------------------------------------------------------
+  clock clk_in (rise edge)                                                    0.00       0.00
+  clock network delay (ideal)                                                 0.00       0.00
+  input external delay                                                        4.00       4.00 r
+  din_valid (in)                                                    0.03      0.01       4.01 r
+  din_valid (net)                               1         0.01                0.00       4.01 r
+  u_in_fifo/wr_en (async_fifo_DATA_WIDTH32_ADDR_WIDTH4)                       0.00       4.01 r
+  u_in_fifo/wr_en (net)                                   0.01                0.00       4.01 r
+  u_in_fifo/U61/AN (NOR2BX1)                                        0.03      0.00 &     4.02 r
+  u_in_fifo/U61/Y (NOR2BX1)                                         0.36      0.24       4.25 r
+  u_in_fifo/n11 (net)                           3         0.02                0.00       4.25 r
+  u_in_fifo/U52/B (NAND2X2)                                         0.36      0.00 &     4.25 r
+  u_in_fifo/U52/Y (NAND2X2)                                         0.43      0.33       4.58 f
+  u_in_fifo/n9 (net)                            9         0.05                0.00       4.58 f
+  u_in_fifo/U51/AN (NAND2BX1)                                       0.43      0.00 &     4.58 f
+  u_in_fifo/U51/Y (NAND2BX1)                                        0.41      0.40       4.98 f
+  u_in_fifo/n10 (net)                           4         0.02                0.00       4.98 f
+  u_in_fifo/U49/C (NOR3X4)                                          0.41      0.00 &     4.98 f
+  u_in_fifo/U49/Y (NOR3X4)                                          0.40      0.31       5.29 r
+  u_in_fifo/n16 (net)                          16         0.03                0.00       5.29 r
+  u_in_fifo/U242/A (CLKBUFX1)                                       0.40      0.00 &     5.29 r
+  u_in_fifo/U242/Y (CLKBUFX1)                                       0.31      0.27       5.56 r
+  u_in_fifo/n172 (net)                         16         0.03                0.00       5.56 r
+  u_in_fifo/U175/A (BUFX2)                                          0.31      0.00 &     5.56 r
+  u_in_fifo/U175/Y (BUFX2)                                          0.50      0.34       5.91 r
+  u_in_fifo/n94 (net)                          34         0.07                0.00       5.91 r
+  u_in_fifo/U667/B0 (AOI2BB2XL)                                     0.50      0.01 &     5.91 r
+  u_in_fifo/U667/Y (AOI2BB2XL)                                      0.17      0.15       6.06 f
+  u_in_fifo/n1113 (net)                         1         0.00                0.00       6.06 f
+  u_in_fifo/mem_reg_2__18_/D (DFFQXL)                               0.17      0.02 &     6.08 f
+  data arrival time                                                                      6.08
+
+  clock clk_in (rise edge)                                                   10.00      10.00
+  clock network delay (propagated)                                            0.11      10.11
+  clock uncertainty                                                          -0.30       9.81
+  u_in_fifo/mem_reg_2__18_/CK (DFFQXL)                                        0.00       9.81 r
+  library setup time                                                         -0.08       9.73
+  data required time                                                                     9.73
+  ----------------------------------------------------------------------------------------------
+  data required time                                                                     9.73
+  data arrival time                                                                     -6.08
+  ----------------------------------------------------------------------------------------------
+  slack (MET)                                                                            3.65
+
+
+1

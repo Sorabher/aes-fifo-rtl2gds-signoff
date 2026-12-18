@@ -1,0 +1,51 @@
+# =============================================================================
+# Foundry PDK & Proprietary IP Protection (STRICTLY EXCLUDED UNDER NDA)
+# =============================================================================
+*.db
+*.lib
+*.pdb
+*.plib
+*.lef
+*.tf
+*.tluplus
+*.nxtgrd
+*_fram/
+*.FRAM
+*.CEL
+macro/
+
+# =============================================================================
+# Large Physical Databases & Binary Tape-out Deliverables
+# =============================================================================
+work/
+output/
+*.mw/
+*.gds
+*.gds2
+*.oas
+*.spef
+*.spef.max
+*.spef.min
+*.sdf
+*.ddc
+*.svf
+
+# =============================================================================
+# EDA Tool Runtime Logs, Simulation Binaries & Editor Backups
+# =============================================================================
+csrc/
+simv*
+*.daidir/
+*.fsdb
+*.vcd
+*.vpd
+ucli.key
+command.log
+filenames*.log
+parasitics_command.log
+default.svf
+*~
+*.swp
+*.tar.gz
+.DS_Store
+Thumbs.db

@@ -1,0 +1,113 @@
+ 
+****************************************
+Report : qor
+Design : aes_fifo_top
+Version: L-2016.03-SP1
+Date   : Thu Dec 17 10:50:52 2026
+****************************************
+
+
+  Timing Path Group 'clk_core'
+  -----------------------------------
+  Levels of Logic:              19.00
+  Critical Path Length:          5.95
+  Critical Path Slack:          -2.39
+  Critical Path Clk Period:      4.00
+  Total Negative Slack:       -453.84
+  No. of Violating Paths:      388.00
+  Worst Hold Violation:         -0.01
+  Total Hold Violation:         -0.03
+  No. of Hold Violations:        6.00
+  -----------------------------------
+
+  Timing Path Group 'clk_div2'
+  -----------------------------------
+  Levels of Logic:               7.00
+  Critical Path Length:          2.47
+  Critical Path Slack:           1.19
+  Critical Path Clk Period:      8.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:          0.00
+  Total Hold Violation:          0.00
+  No. of Hold Violations:        0.00
+  -----------------------------------
+
+  Timing Path Group 'clk_in'
+  -----------------------------------
+  Levels of Logic:               9.00
+  Critical Path Length:          2.24
+  Critical Path Slack:           3.41
+  Critical Path Clk Period:     10.00
+  Total Negative Slack:          0.00
+  No. of Violating Paths:        0.00
+  Worst Hold Violation:         -0.01
+  Total Hold Violation:         -0.02
+  No. of Hold Violations:        5.00
+  -----------------------------------
+
+
+  Cell Count
+  -----------------------------------
+  Hierarchical Cell Count:         24
+  Hierarchical Port Count:       1138
+  Leaf Cell Count:              12923
+  Buf/Inv Cell Count:            1966
+  Buf Cell Count:                  78
+  Inv Cell Count:                1888
+  CT Buf/Inv Cell Count:           57
+  Combinational Cell Count:     11427
+  Sequential Cell Count:         1496
+  Macro Count:                      0
+  -----------------------------------
+
+
+  Area
+  -----------------------------------
+  Combinational Area:    43241.285999
+  Noncombinational Area: 22055.644723
+  Buf/Inv Area:           4489.732936
+  Total Buffer Area:           263.19
+  Total Inverter Area:        4226.54
+  Macro/Black Box Area:      0.000000
+  Net Area:                  0.000000
+  Net XLength        :      186994.45
+  Net YLength        :      188701.02
+  -----------------------------------
+  Cell Area:             65296.930722
+  Design Area:           65296.930722
+  Net Length        :       375695.47
+
+
+  Design Rules
+  -----------------------------------
+  Total Number of Nets:         12996
+  Nets With Violations:          1176
+  Max Trans Violations:          1041
+  Max Cap Violations:             145
+  Max Fanout Violations:          175
+  -----------------------------------
+
+
+  Hostname: IC
+
+  Compile CPU Statistics
+  -----------------------------------------
+  Resource Sharing:                    0.00
+  Logic Optimization:                  0.00
+  Mapping Optimization:                2.16
+  -----------------------------------------
+  Overall Compile Time:                2.23
+  Overall Compile Wall Clock Time:     2.26
+
+  --------------------------------------------------------------------
+
+  Design  WNS: 2.39  TNS: 453.84  Number of Violating Paths: 388
+
+
+  Design (Hold)  WNS: 0.01  TNS: 0.05  Number of Violating Paths: 11
+
+  --------------------------------------------------------------------
+
+
+1

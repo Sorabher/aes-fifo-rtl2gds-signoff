@@ -1,0 +1,113 @@
+
+                                 Formality (R)
+
+               Version L-2016.03-SP1 for linux64 - Apr 13, 2016 
+
+                    Copyright (c) 1988 - 2016 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+            or distribution of this software is strictly prohibited.
+
+  ** Highlights of Formality (R) Version L-2016.03 **
+   - New alternate verification strategies for resolving inconclusive verifications
+   - Automation for deploying alternate strategies
+   - New command to export the mapping of reference to implementation registers
+   - New capability to combine PG and low power information from db libraries with Verilog functional models
+
+   * Please refer to the Formality Release Notes for details and additional enhancements
+
+Build: 4031317
+Hostname: IC (RHEL64)
+Current time: Thu Dec 17 15:11:50 2026
+
+Loading db file '/opt/Synopsys/Formality2016/libraries/syn/gtech.db'
+set_app_var hdlin_dwroot /opt/Synopsys/Synplify2015
+/opt/Synopsys/Synplify2015
+#set_svf ../../output/aes_fifo_top.svf
+read_db /opt/Foundary_Library/TSMC90/aci/sc-x/synopsys/slow.db
+Loading db file '/opt/Foundary_Library/TSMC90/aci/sc-x/synopsys/slow.db'
+1
+read_verilog -r ../../output/aes_fifo_top_syn.v
+No target library specified, default is WORK
+Loading verilog file '/home/IC/projects/aes_sram_subsys/output/aes_fifo_top_syn.v'
+Current container set to 'r'
+1
+set_top r:/WORK/aes_fifo_top
+Setting top design to 'r:/WORK/aes_fifo_top'
+Status:  Implementing inferred operators...
+Top design successfully set to 'r:/WORK/aes_fifo_top'
+Reference design set to 'r:/WORK/aes_fifo_top'
+1
+read_verilog -i ../../output/aes_fifo_top_pr.v
+No target library specified, default is WORK
+Loading verilog file '/home/IC/projects/aes_sram_subsys/output/aes_fifo_top_pr.v'
+Current container set to 'i'
+1
+set_top i:/WORK/aes_fifo_top
+Setting top design to 'i:/WORK/aes_fifo_top'
+Status:  Implementing inferred operators...
+Top design successfully set to 'i:/WORK/aes_fifo_top'
+Implementation design set to 'i:/WORK/aes_fifo_top'
+1
+match
+Reference design is 'r:/WORK/aes_fifo_top'
+Implementation design is 'i:/WORK/aes_fifo_top'
+    Info:  Detected netlists in reference and implementation designs.
+           Starting fast netlist verification mode.
+Status:  Checking designs...
+Status:  Building verification models...
+Status:  Matching...
+    Info:  Matching results from fast netlist verification mode may
+           change during the verification step.
+    
+*********************************** Matching Results ***********************************    
+ 1531 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 71 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+1
+verify
+Reference design is 'r:/WORK/aes_fifo_top'
+Implementation design is 'i:/WORK/aes_fifo_top'
+    
+****************************************************************************************
+
+Status:  Verifying...
+    
+*********************************** Matching Results ***********************************    
+ 1531 Compare points matched by name    
+ 0 Compare points matched by signature analysis    
+ 0 Compare points matched by topology    
+ 71 Matched primary inputs, black-box outputs    
+ 0(0) Unmatched reference(implementation) compare points    
+ 0(0) Unmatched reference(implementation) primary inputs, black-box outputs    
+****************************************************************************************
+
+********************************* Verification Results *********************************
+Verification SUCCEEDED
+----------------------
+ Reference design: r:/WORK/aes_fifo_top
+ Implementation design: i:/WORK/aes_fifo_top
+ 1531 Passing compare points
+----------------------------------------------------------------------------------------
+Matched Compare Points     BBPin    Loop   BBNet     Cut    Port     DFF     LAT   TOTAL
+----------------------------------------------------------------------------------------
+Passing (equivalent)           0       0       0       0      35    1496       0    1531
+Failing (not equivalent)       0       0       0       0       0       0       0       0
+****************************************************************************************
+1
+redirect ../../reports/fm_pr_failing_points.rpt {report_failing_points}
+redirect ../../reports/fm_pr_matched_points.rpt {report_matched_points}
+exit
+
+Maximum memory usage for this session: 416540 KB
+CPU usage for this session: 1.86 seconds
+Current time: Thu Dec 17 15:11:51 2026
+Elapsed time: 11 seconds
+
+Thank you for using Formality (R)!

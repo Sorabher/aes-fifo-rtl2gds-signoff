@@ -1,0 +1,14 @@
+Command: ./simv -l vcs_post_sim.log
+Chronologic VCS simulator copyright 1991-2014
+Contains Synopsys proprietary information.
+Compiler version I-2014.03_Full64; Runtime version I-2014.03_Full64;  Dec 18 12:20 2026
+Doing SDF annotation ...... Done
+=============================================
+PASS! AES-128 Ciphertext = 3925841d02dc09fbdc118597196a0b32
+=============================================
+$finish called from file "../../tb/tb_aes_fifo_top.v", line 103.
+$finish at simulation time               270155
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 270155 ps
+CPU Time:      0.040 seconds;       Data structure size:   4.0Mb
+Fri Dec 18 12:20:07 2026
